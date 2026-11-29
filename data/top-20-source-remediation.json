@@ -1,7 +1,7 @@
 {
   "generatedFrom": "live-alerts.json",
-  "generatedAt": "2026-11-28T05:43:29.947Z",
-  "totalSourceErrors": 268,
+  "generatedAt": "2026-11-29T05:42:07.603Z",
+  "totalSourceErrors": 270,
   "top20": [
     {
       "id": "aviation-herald-rss",
@@ -259,6 +259,23 @@
       "isMachineReadable": false
     },
     {
+      "id": "reddit-unitedkingdom-rss",
+      "provider": "Reddit - r/unitedkingdom",
+      "endpoint": "https://www.reddit.com/r/unitedkingdom/.rss",
+      "finalUrl": "",
+      "category": "not-found-404",
+      "statusKind": "",
+      "message": "HTTP 404",
+      "status": 404,
+      "rankScore": 5,
+      "suggestedAction": "move source to quarantine and replace endpoint with current live URL",
+      "replacementCandidate": "",
+      "sourceKind": "rss",
+      "sourceLane": "context",
+      "sourceRegion": "",
+      "isMachineReadable": true
+    },
+    {
       "id": "reddit-worldnews-rss",
       "provider": "Reddit - r/worldnews",
       "endpoint": "https://www.reddit.com/r/worldnews/.rss",
@@ -325,23 +342,6 @@
       "sourceLane": "context",
       "sourceRegion": "",
       "isMachineReadable": true
-    },
-    {
-      "id": "west-yorkshire-police-missing-rss",
-      "provider": "West Yorkshire Police - Missing",
-      "endpoint": "https://www.westyorkshire.police.uk/news-appeals/missing",
-      "finalUrl": "",
-      "category": "not-found-404",
-      "statusKind": "",
-      "message": "HTTP 404",
-      "status": 404,
-      "rankScore": 5,
-      "suggestedAction": "move source to quarantine and replace endpoint with current live URL",
-      "replacementCandidate": "",
-      "sourceKind": "html",
-      "sourceLane": "incidents",
-      "sourceRegion": "",
-      "isMachineReadable": false
     }
   ]
 }
