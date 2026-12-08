@@ -1,65 +1,16 @@
 {
-  "generatedAt": "2026-12-07T17:17:48.735Z",
+  "generatedAt": "2026-12-08T16:57:43.508Z",
   "count": 272,
   "metrics": {
     "total": 272,
-    "newThisWeek": 1,
-    "avgTimeInQuarantineHours": 4093,
+    "newThisWeek": 0,
+    "avgTimeInQuarantineHours": 4122,
     "avgHealthScore": 1,
     "reQuarantineRate": 0,
     "reQuarantined": 0,
     "restoredTotal": 0
   },
   "sources": [
-    {
-      "id": "psni-news",
-      "provider": "Police Service of Northern Ireland a News",
-      "endpoint": "https://www.psni.police.uk/latest-news?source=psni-news",
-      "kind": "html",
-      "lane": "incidents",
-      "region": "uk",
-      "healthScore": 0,
-      "status": "auto-quarantined",
-      "reason": "Access protection added — errors alternate between auth blocks and anti-bot; consider Playwright fallback or new endpoint",
-      "quarantinedAt": "2026-12-07T17:17:48.735Z",
-      "lastErrorCategory": "brittle-selectors-or-js-rendering",
-      "lastErrorMessage": "Playwright browser not installed: browser. Type.launch: Executable doesn't exist at /home/runner/.cache/ms-playwright/chromium_headless_shell-1217/chrome-headless-shell-linux64/chrome-headless-shell ╔════════════════════════════════════════════════════════════╗ ║ Looks like Playwright was just installed or updated. ║ ║ Please run the following command to download new browsers: ║ ║ ║ ║ npx playwright install ║ ║ ║ ║ <3 Playwright Team ║ ╚════════════════════════════════════════════════════════════╝",
-      "consecutiveFailures": 6,
-      "consecutiveTimeoutFailures": 0,
-      "consecutiveBlockedFailures": 0,
-      "consecutiveDeadUrlFailures": 0,
-      "recentErrors": [
-        {
-          "category": "blocked-or-auth",
-          "message": "HTTP 403",
-          "at": "2026-11-01T11:45:49.979Z"
-        },
-        {
-          "category": "blocked-or-auth",
-          "message": "HTTP 403",
-          "at": "2026-11-03T16:47:18.209Z"
-        },
-        {
-          "category": "blocked-or-auth",
-          "message": "HTTP 403",
-          "at": "2026-11-05T20:11:34.882Z"
-        },
-        {
-          "category": "blocked-or-auth",
-          "message": "HTTP 403",
-          "at": "2026-11-07T23:14:17.893Z"
-        },
-        {
-          "category": "brittle-selectors-or-js-rendering",
-          "message": "Playwright browser not installed: browserType.launch: Executable doesn't exist at /home/runner/.cache/ms-playwright/chromium_headless_shell-1217/chrome-headless-shell-linux64/chrome-headless-shell\n╔════════════════════════════════════════════════════════════╗\n║ Looks like Playwright was just installed or updated.       ║\n║ Please run the following command to download new browsers: ║\n║                                                            ║\n║     npx playwright install                                 ║\n║                                                            ║\n║ <3 Playwright Team                                         ║\n╚════════════════════════════════════════════════════════════╝",
-          "at": "2026-12-07T17:17:48.735Z"
-        }
-      ],
-      "replacementSuggestion": "",
-      "reviewBy": "2026-12-14T17:17:48.735Z",
-      "lastFailureAt": "2026-12-07T17:17:48.735Z",
-      "lastCheckedAt": "2026-12-07T17:17:48.735Z"
-    },
     {
       "id": "ecfr-feeds-index",
       "provider": "ECFR - Newsroom",
@@ -1767,13 +1718,13 @@
         {
           "category": "anti-bot-protection",
           "message": "Blocked by anti-bot protection",
-          "at": "2026-12-07T17:17:48.735Z"
+          "at": "2026-12-08T16:57:43.508Z"
         }
       ],
       "replacementSuggestion": "",
-      "reviewBy": "2026-12-14T17:17:48.735Z",
-      "lastFailureAt": "2026-12-07T17:17:48.735Z",
-      "lastCheckedAt": "2026-12-07T17:17:48.735Z"
+      "reviewBy": "2026-12-15T16:57:43.508Z",
+      "lastFailureAt": "2026-12-08T16:57:43.508Z",
+      "lastCheckedAt": "2026-12-08T16:57:43.508Z"
     },
     {
       "id": "portugal-pj-news",
@@ -1788,16 +1739,11 @@
       "quarantinedAt": "2026-10-28T10:26:48.055Z",
       "lastErrorCategory": "network-failure",
       "lastErrorMessage": "fetch failed",
-      "consecutiveFailures": 11,
+      "consecutiveFailures": 12,
       "consecutiveTimeoutFailures": 0,
       "consecutiveBlockedFailures": 0,
       "consecutiveDeadUrlFailures": 0,
       "recentErrors": [
-        {
-          "category": "network-failure",
-          "message": "fetch failed",
-          "at": "2026-10-30T10:55:55.135Z"
-        },
         {
           "category": "network-failure",
           "message": "fetch failed",
@@ -1817,12 +1763,17 @@
           "category": "network-failure",
           "message": "fetch failed",
           "at": "2026-11-07T23:14:17.893Z"
+        },
+        {
+          "category": "network-failure",
+          "message": "fetch failed",
+          "at": "2026-12-08T16:57:43.508Z"
         }
       ],
       "replacementSuggestion": "",
-      "reviewBy": "2026-11-14T23:14:17.893Z",
-      "lastFailureAt": "2026-11-07T23:14:17.893Z",
-      "lastCheckedAt": "2026-11-07T23:14:17.893Z"
+      "reviewBy": "2026-12-15T16:57:43.508Z",
+      "lastFailureAt": "2026-12-08T16:57:43.508Z",
+      "lastCheckedAt": "2026-12-08T16:57:43.508Z"
     },
     {
       "id": "ec-police-news",
@@ -1984,11 +1935,16 @@
       "quarantinedAt": "2026-10-28T10:26:48.055Z",
       "lastErrorCategory": "blocked-or-auth",
       "lastErrorMessage": "HTTP 403",
-      "consecutiveFailures": 12,
+      "consecutiveFailures": 11,
       "consecutiveTimeoutFailures": 0,
-      "consecutiveBlockedFailures": 12,
+      "consecutiveBlockedFailures": 11,
       "consecutiveDeadUrlFailures": 0,
       "recentErrors": [
+        {
+          "category": "blocked-or-auth",
+          "message": "HTTP 403",
+          "at": "2026-10-30T10:55:55.135Z"
+        },
         {
           "category": "blocked-or-auth",
           "message": "HTTP 403",
@@ -2008,17 +1964,12 @@
           "category": "blocked-or-auth",
           "message": "HTTP 403",
           "at": "2026-11-07T23:14:17.893Z"
-        },
-        {
-          "category": "blocked-or-auth",
-          "message": "HTTP 403",
-          "at": "2026-12-07T17:17:48.735Z"
         }
       ],
       "replacementSuggestion": "",
-      "reviewBy": "2026-12-14T17:17:48.735Z",
-      "lastFailureAt": "2026-12-07T17:17:48.735Z",
-      "lastCheckedAt": "2026-12-07T17:17:48.735Z"
+      "reviewBy": "2026-11-14T23:14:17.893Z",
+      "lastFailureAt": "2026-11-07T23:14:17.893Z",
+      "lastCheckedAt": "2026-11-07T23:14:17.893Z"
     },
     {
       "id": "england-naturally",
@@ -2061,13 +2012,62 @@
         {
           "category": "network-failure",
           "message": "fetch failed",
-          "at": "2026-12-07T17:17:48.735Z"
+          "at": "2026-12-08T16:57:43.508Z"
         }
       ],
       "replacementSuggestion": "",
-      "reviewBy": "2026-12-14T17:17:48.735Z",
-      "lastFailureAt": "2026-12-07T17:17:48.735Z",
-      "lastCheckedAt": "2026-12-07T17:17:48.735Z"
+      "reviewBy": "2026-12-15T16:57:43.508Z",
+      "lastFailureAt": "2026-12-08T16:57:43.508Z",
+      "lastCheckedAt": "2026-12-08T16:57:43.508Z"
+    },
+    {
+      "id": "hacker-news-rss",
+      "provider": "Hacker News",
+      "endpoint": "https://news.ycombinator.com/rss",
+      "kind": "rss",
+      "lane": "context",
+      "region": "international",
+      "healthScore": 0,
+      "status": "auto-quarantined",
+      "reason": "Health score degraded to 0 after repeated failures",
+      "quarantinedAt": "2026-10-10T00:25:43.815Z",
+      "lastErrorCategory": "anti-bot-protection",
+      "lastErrorMessage": "Blocked by anti-bot protection",
+      "consecutiveFailures": 19,
+      "consecutiveTimeoutFailures": 0,
+      "consecutiveBlockedFailures": 0,
+      "consecutiveDeadUrlFailures": 0,
+      "recentErrors": [
+        {
+          "category": "http-status-error",
+          "message": "HTTP 419",
+          "at": "2026-11-01T11:45:49.979Z"
+        },
+        {
+          "category": "http-status-error",
+          "message": "HTTP 419",
+          "at": "2026-11-03T16:47:18.209Z"
+        },
+        {
+          "category": "http-status-error",
+          "message": "HTTP 419",
+          "at": "2026-11-05T20:11:34.882Z"
+        },
+        {
+          "category": "http-status-error",
+          "message": "HTTP 419",
+          "at": "2026-11-07T23:14:17.893Z"
+        },
+        {
+          "category": "anti-bot-protection",
+          "message": "Blocked by anti-bot protection",
+          "at": "2026-12-08T16:57:43.508Z"
+        }
+      ],
+      "replacementSuggestion": "",
+      "reviewBy": "2026-12-15T16:57:43.508Z",
+      "lastFailureAt": "2026-12-08T16:57:43.508Z",
+      "lastCheckedAt": "2026-12-08T16:57:43.508Z"
     },
     {
       "id": "london-gov-home",
@@ -2257,13 +2257,13 @@
         {
           "category": "network-failure",
           "message": "fetch failed",
-          "at": "2026-12-07T17:17:48.735Z"
+          "at": "2026-12-08T16:57:43.508Z"
         }
       ],
       "replacementSuggestion": "",
-      "reviewBy": "2026-12-14T17:17:48.735Z",
-      "lastFailureAt": "2026-12-07T17:17:48.735Z",
-      "lastCheckedAt": "2026-12-07T17:17:48.735Z"
+      "reviewBy": "2026-12-15T16:57:43.508Z",
+      "lastFailureAt": "2026-12-08T16:57:43.508Z",
+      "lastCheckedAt": "2026-12-08T16:57:43.508Z"
     },
     {
       "id": "west-yorkshire-police-news",
@@ -2404,13 +2404,13 @@
         {
           "category": "blocked-or-auth",
           "message": "HTTP 403",
-          "at": "2026-12-07T17:17:48.735Z"
+          "at": "2026-12-08T16:57:43.508Z"
         }
       ],
       "replacementSuggestion": "",
-      "reviewBy": "2026-12-14T17:17:48.735Z",
-      "lastFailureAt": "2026-12-07T17:17:48.735Z",
-      "lastCheckedAt": "2026-12-07T17:17:48.735Z"
+      "reviewBy": "2026-12-15T16:57:43.508Z",
+      "lastFailureAt": "2026-12-08T16:57:43.508Z",
+      "lastCheckedAt": "2026-12-08T16:57:43.508Z"
     },
     {
       "id": "really-ree",
@@ -2453,13 +2453,13 @@
         {
           "category": "blocked-or-auth",
           "message": "HTTP 401",
-          "at": "2026-12-07T17:17:48.735Z"
+          "at": "2026-12-08T16:57:43.508Z"
         }
       ],
       "replacementSuggestion": "",
-      "reviewBy": "2026-12-14T17:17:48.735Z",
-      "lastFailureAt": "2026-12-07T17:17:48.735Z",
-      "lastCheckedAt": "2026-12-07T17:17:48.735Z"
+      "reviewBy": "2026-12-15T16:57:43.508Z",
+      "lastFailureAt": "2026-12-08T16:57:43.508Z",
+      "lastCheckedAt": "2026-12-08T16:57:43.508Z"
     },
     {
       "id": "ocam-be-english",
@@ -2551,13 +2551,13 @@
         {
           "category": "blocked-or-auth",
           "message": "HTTP 401",
-          "at": "2026-12-07T17:17:48.735Z"
+          "at": "2026-12-08T16:57:43.508Z"
         }
       ],
       "replacementSuggestion": "",
-      "reviewBy": "2026-12-14T17:17:48.735Z",
-      "lastFailureAt": "2026-12-07T17:17:48.735Z",
-      "lastCheckedAt": "2026-12-07T17:17:48.735Z"
+      "reviewBy": "2026-12-15T16:57:43.508Z",
+      "lastFailureAt": "2026-12-08T16:57:43.508Z",
+      "lastCheckedAt": "2026-12-08T16:57:43.508Z"
     },
     {
       "id": "thank-you-for-the-days",
@@ -2600,13 +2600,13 @@
         {
           "category": "blocked-or-auth",
           "message": "HTTP 401",
-          "at": "2026-12-07T17:17:48.735Z"
+          "at": "2026-12-08T16:57:43.508Z"
         }
       ],
       "replacementSuggestion": "",
-      "reviewBy": "2026-12-14T17:17:48.735Z",
-      "lastFailureAt": "2026-12-07T17:17:48.735Z",
-      "lastCheckedAt": "2026-12-07T17:17:48.735Z"
+      "reviewBy": "2026-12-15T16:57:43.508Z",
+      "lastFailureAt": "2026-12-08T16:57:43.508Z",
+      "lastCheckedAt": "2026-12-08T16:57:43.508Z"
     },
     {
       "id": "eu-ejustice-news-rss",
@@ -2649,13 +2649,13 @@
         {
           "category": "blocked-or-auth",
           "message": "HTTP 403",
-          "at": "2026-12-07T17:17:48.735Z"
+          "at": "2026-12-08T16:57:43.508Z"
         }
       ],
       "replacementSuggestion": "",
-      "reviewBy": "2026-12-14T17:17:48.735Z",
-      "lastFailureAt": "2026-12-07T17:17:48.735Z",
-      "lastCheckedAt": "2026-12-07T17:17:48.735Z"
+      "reviewBy": "2026-12-15T16:57:43.508Z",
+      "lastFailureAt": "2026-12-08T16:57:43.508Z",
+      "lastCheckedAt": "2026-12-08T16:57:43.508Z"
     },
     {
       "id": "sapo-se-english",
@@ -2817,16 +2817,11 @@
       "quarantinedAt": "2026-08-23T18:52:52.565Z",
       "lastErrorCategory": "anti-bot-protection",
       "lastErrorMessage": "Blocked by anti-bot protection",
-      "consecutiveFailures": 41,
+      "consecutiveFailures": 42,
       "consecutiveTimeoutFailures": 0,
-      "consecutiveBlockedFailures": 41,
+      "consecutiveBlockedFailures": 42,
       "consecutiveDeadUrlFailures": 0,
       "recentErrors": [
-        {
-          "category": "anti-bot-protection",
-          "message": "Blocked by anti-bot protection",
-          "at": "2026-10-30T10:55:55.135Z"
-        },
         {
           "category": "anti-bot-protection",
           "message": "Blocked by anti-bot protection",
@@ -2846,12 +2841,17 @@
           "category": "anti-bot-protection",
           "message": "Blocked by anti-bot protection",
           "at": "2026-11-07T23:14:17.893Z"
+        },
+        {
+          "category": "anti-bot-protection",
+          "message": "Blocked by anti-bot protection",
+          "at": "2026-12-08T16:57:43.508Z"
         }
       ],
       "replacementSuggestion": "",
-      "reviewBy": "2026-11-14T23:14:17.893Z",
-      "lastFailureAt": "2026-11-07T23:14:17.893Z",
-      "lastCheckedAt": "2026-11-07T23:14:17.893Z"
+      "reviewBy": "2026-12-15T16:57:43.508Z",
+      "lastFailureAt": "2026-12-08T16:57:43.508Z",
+      "lastCheckedAt": "2026-12-08T16:57:43.508Z"
     },
     {
       "id": "met-police-news",
@@ -2866,16 +2866,11 @@
       "quarantinedAt": "2026-08-23T18:52:52.565Z",
       "lastErrorCategory": "anti-bot-protection",
       "lastErrorMessage": "Blocked by anti-bot protection",
-      "consecutiveFailures": 41,
+      "consecutiveFailures": 42,
       "consecutiveTimeoutFailures": 0,
-      "consecutiveBlockedFailures": 41,
+      "consecutiveBlockedFailures": 42,
       "consecutiveDeadUrlFailures": 0,
       "recentErrors": [
-        {
-          "category": "anti-bot-protection",
-          "message": "Blocked by anti-bot protection",
-          "at": "2026-10-30T10:55:55.135Z"
-        },
         {
           "category": "anti-bot-protection",
           "message": "Blocked by anti-bot protection",
@@ -2895,12 +2890,17 @@
           "category": "anti-bot-protection",
           "message": "Blocked by anti-bot protection",
           "at": "2026-11-07T23:14:17.893Z"
+        },
+        {
+          "category": "anti-bot-protection",
+          "message": "Blocked by anti-bot protection",
+          "at": "2026-12-08T16:57:43.508Z"
         }
       ],
       "replacementSuggestion": "",
-      "reviewBy": "2026-11-14T23:14:17.893Z",
-      "lastFailureAt": "2026-11-07T23:14:17.893Z",
-      "lastCheckedAt": "2026-11-07T23:14:17.893Z"
+      "reviewBy": "2026-12-15T16:57:43.508Z",
+      "lastFailureAt": "2026-12-08T16:57:43.508Z",
+      "lastCheckedAt": "2026-12-08T16:57:43.508Z"
     },
     {
       "id": "gmp-news",
@@ -3090,13 +3090,13 @@
         {
           "category": "brittle-selectors-or-js-rendering",
           "message": "No items parsed from source payload",
-          "at": "2026-12-07T17:17:48.735Z"
+          "at": "2026-12-08T16:57:43.508Z"
         }
       ],
       "replacementSuggestion": "",
-      "reviewBy": "2026-12-14T17:17:48.735Z",
-      "lastFailureAt": "2026-12-07T17:17:48.735Z",
-      "lastCheckedAt": "2026-12-07T17:17:48.735Z"
+      "reviewBy": "2026-12-15T16:57:43.508Z",
+      "lastFailureAt": "2026-12-08T16:57:43.508Z",
+      "lastCheckedAt": "2026-12-08T16:57:43.508Z"
     },
     {
       "id": "belfast-live",
@@ -3139,13 +3139,13 @@
         {
           "category": "brittle-selectors-or-js-rendering",
           "message": "No items parsed from source payload",
-          "at": "2026-12-07T17:17:48.735Z"
+          "at": "2026-12-08T16:57:43.508Z"
         }
       ],
       "replacementSuggestion": "",
-      "reviewBy": "2026-12-14T17:17:48.735Z",
-      "lastFailureAt": "2026-12-07T17:17:48.735Z",
-      "lastCheckedAt": "2026-12-07T17:17:48.735Z"
+      "reviewBy": "2026-12-15T16:57:43.508Z",
+      "lastFailureAt": "2026-12-08T16:57:43.508Z",
+      "lastCheckedAt": "2026-12-08T16:57:43.508Z"
     },
     {
       "id": "birmingham-mail",
@@ -3188,13 +3188,13 @@
         {
           "category": "brittle-selectors-or-js-rendering",
           "message": "No items parsed from source payload",
-          "at": "2026-12-07T17:17:48.735Z"
+          "at": "2026-12-08T16:57:43.508Z"
         }
       ],
       "replacementSuggestion": "",
-      "reviewBy": "2026-12-14T17:17:48.735Z",
-      "lastFailureAt": "2026-12-07T17:17:48.735Z",
-      "lastCheckedAt": "2026-12-07T17:17:48.735Z"
+      "reviewBy": "2026-12-15T16:57:43.508Z",
+      "lastFailureAt": "2026-12-08T16:57:43.508Z",
+      "lastCheckedAt": "2026-12-08T16:57:43.508Z"
     },
     {
       "id": "cambridge-news",
@@ -3237,13 +3237,13 @@
         {
           "category": "brittle-selectors-or-js-rendering",
           "message": "No items parsed from source payload",
-          "at": "2026-12-07T17:17:48.735Z"
+          "at": "2026-12-08T16:57:43.508Z"
         }
       ],
       "replacementSuggestion": "",
-      "reviewBy": "2026-12-14T17:17:48.735Z",
-      "lastFailureAt": "2026-12-07T17:17:48.735Z",
-      "lastCheckedAt": "2026-12-07T17:17:48.735Z"
+      "reviewBy": "2026-12-15T16:57:43.508Z",
+      "lastFailureAt": "2026-12-08T16:57:43.508Z",
+      "lastCheckedAt": "2026-12-08T16:57:43.508Z"
     },
     {
       "id": "daily-mirror",
@@ -3286,13 +3286,13 @@
         {
           "category": "brittle-selectors-or-js-rendering",
           "message": "No items parsed from source payload",
-          "at": "2026-12-07T17:17:48.735Z"
+          "at": "2026-12-08T16:57:43.508Z"
         }
       ],
       "replacementSuggestion": "",
-      "reviewBy": "2026-12-14T17:17:48.735Z",
-      "lastFailureAt": "2026-12-07T17:17:48.735Z",
-      "lastCheckedAt": "2026-12-07T17:17:48.735Z"
+      "reviewBy": "2026-12-15T16:57:43.508Z",
+      "lastFailureAt": "2026-12-08T16:57:43.508Z",
+      "lastCheckedAt": "2026-12-08T16:57:43.508Z"
     },
     {
       "id": "wales-online",
@@ -3335,13 +3335,13 @@
         {
           "category": "brittle-selectors-or-js-rendering",
           "message": "No items parsed from source payload",
-          "at": "2026-12-07T17:17:48.735Z"
+          "at": "2026-12-08T16:57:43.508Z"
         }
       ],
       "replacementSuggestion": "",
-      "reviewBy": "2026-12-14T17:17:48.735Z",
-      "lastFailureAt": "2026-12-07T17:17:48.735Z",
-      "lastCheckedAt": "2026-12-07T17:17:48.735Z"
+      "reviewBy": "2026-12-15T16:57:43.508Z",
+      "lastFailureAt": "2026-12-08T16:57:43.508Z",
+      "lastCheckedAt": "2026-12-08T16:57:43.508Z"
     },
     {
       "id": "my-london-rss",
@@ -3384,13 +3384,13 @@
         {
           "category": "brittle-selectors-or-js-rendering",
           "message": "No items parsed from source payload",
-          "at": "2026-12-07T17:17:48.735Z"
+          "at": "2026-12-08T16:57:43.508Z"
         }
       ],
       "replacementSuggestion": "",
-      "reviewBy": "2026-12-14T17:17:48.735Z",
-      "lastFailureAt": "2026-12-07T17:17:48.735Z",
-      "lastCheckedAt": "2026-12-07T17:17:48.735Z"
+      "reviewBy": "2026-12-15T16:57:43.508Z",
+      "lastFailureAt": "2026-12-08T16:57:43.508Z",
+      "lastCheckedAt": "2026-12-08T16:57:43.508Z"
     },
     {
       "id": "cambridgeshire-police-news-search",
@@ -3433,13 +3433,13 @@
         {
           "category": "brittle-selectors-or-js-rendering",
           "message": "No items parsed from source payload",
-          "at": "2026-12-07T17:17:48.735Z"
+          "at": "2026-12-08T16:57:43.508Z"
         }
       ],
       "replacementSuggestion": "",
-      "reviewBy": "2026-12-14T17:17:48.735Z",
-      "lastFailureAt": "2026-12-07T17:17:48.735Z",
-      "lastCheckedAt": "2026-12-07T17:17:48.735Z"
+      "reviewBy": "2026-12-15T16:57:43.508Z",
+      "lastFailureAt": "2026-12-08T16:57:43.508Z",
+      "lastCheckedAt": "2026-12-08T16:57:43.508Z"
     },
     {
       "id": "manchester-evening-news",
@@ -3482,13 +3482,13 @@
         {
           "category": "brittle-selectors-or-js-rendering",
           "message": "No items parsed from source payload",
-          "at": "2026-12-07T17:17:48.735Z"
+          "at": "2026-12-08T16:57:43.508Z"
         }
       ],
       "replacementSuggestion": "",
-      "reviewBy": "2026-12-14T17:17:48.735Z",
-      "lastFailureAt": "2026-12-07T17:17:48.735Z",
-      "lastCheckedAt": "2026-12-07T17:17:48.735Z"
+      "reviewBy": "2026-12-15T16:57:43.508Z",
+      "lastFailureAt": "2026-12-08T16:57:43.508Z",
+      "lastCheckedAt": "2026-12-08T16:57:43.508Z"
     },
     {
       "id": "west-yorkshire-police-missing-rss",
@@ -3503,11 +3503,16 @@
       "quarantinedAt": "2026-08-11T02:55:30.915Z",
       "lastErrorCategory": "not-found-404",
       "lastErrorMessage": "HTTP 404",
-      "consecutiveFailures": 49,
+      "consecutiveFailures": 48,
       "consecutiveTimeoutFailures": 0,
       "consecutiveBlockedFailures": 0,
       "consecutiveDeadUrlFailures": 0,
       "recentErrors": [
+        {
+          "category": "not-found-404",
+          "message": "HTTP 404",
+          "at": "2026-10-30T10:55:55.135Z"
+        },
         {
           "category": "blocked-or-auth",
           "message": "HTTP 403",
@@ -3527,17 +3532,12 @@
           "category": "not-found-404",
           "message": "HTTP 404",
           "at": "2026-11-07T23:14:17.893Z"
-        },
-        {
-          "category": "not-found-404",
-          "message": "HTTP 404",
-          "at": "2026-12-07T17:17:48.735Z"
         }
       ],
       "replacementSuggestion": "",
-      "reviewBy": "2026-12-14T17:17:48.735Z",
-      "lastFailureAt": "2026-12-07T17:17:48.735Z",
-      "lastCheckedAt": "2026-12-07T17:17:48.735Z"
+      "reviewBy": "2026-11-14T23:14:17.893Z",
+      "lastFailureAt": "2026-11-07T23:14:17.893Z",
+      "lastCheckedAt": "2026-11-07T23:14:17.893Z"
     },
     {
       "id": "guys-st-thomas-news",
@@ -3797,11 +3797,16 @@
       "quarantinedAt": "2026-07-26T17:28:21.274Z",
       "lastErrorCategory": "blocked-or-auth",
       "lastErrorMessage": "HTTP 403",
-      "consecutiveFailures": 56,
+      "consecutiveFailures": 55,
       "consecutiveTimeoutFailures": 0,
-      "consecutiveBlockedFailures": 56,
+      "consecutiveBlockedFailures": 55,
       "consecutiveDeadUrlFailures": 0,
       "recentErrors": [
+        {
+          "category": "blocked-or-auth",
+          "message": "HTTP 403",
+          "at": "2026-10-30T10:55:55.135Z"
+        },
         {
           "category": "blocked-or-auth",
           "message": "HTTP 403",
@@ -3821,17 +3826,12 @@
           "category": "blocked-or-auth",
           "message": "HTTP 403",
           "at": "2026-11-07T23:14:17.893Z"
-        },
-        {
-          "category": "blocked-or-auth",
-          "message": "HTTP 403",
-          "at": "2026-12-07T17:17:48.735Z"
         }
       ],
       "replacementSuggestion": "",
-      "reviewBy": "2026-12-14T17:17:48.735Z",
-      "lastFailureAt": "2026-12-07T17:17:48.735Z",
-      "lastCheckedAt": "2026-12-07T17:17:48.735Z"
+      "reviewBy": "2026-11-14T23:14:17.893Z",
+      "lastFailureAt": "2026-11-07T23:14:17.893Z",
+      "lastCheckedAt": "2026-11-07T23:14:17.893Z"
     },
     {
       "id": "surgezirc-uk",
@@ -3874,13 +3874,13 @@
         {
           "category": "not-found-404",
           "message": "HTTP 404",
-          "at": "2026-12-07T17:17:48.735Z"
+          "at": "2026-12-08T16:57:43.508Z"
         }
       ],
       "replacementSuggestion": "",
-      "reviewBy": "2026-12-14T17:17:48.735Z",
-      "lastFailureAt": "2026-12-07T17:17:48.735Z",
-      "lastCheckedAt": "2026-12-07T17:17:48.735Z"
+      "reviewBy": "2026-12-15T16:57:43.508Z",
+      "lastFailureAt": "2026-12-08T16:57:43.508Z",
+      "lastCheckedAt": "2026-12-08T16:57:43.508Z"
     },
     {
       "id": "secret-london-rss",
@@ -3923,13 +3923,13 @@
         {
           "category": "brittle-selectors-or-js-rendering",
           "message": "No items parsed from source payload",
-          "at": "2026-12-07T17:17:48.735Z"
+          "at": "2026-12-08T16:57:43.508Z"
         }
       ],
       "replacementSuggestion": "",
-      "reviewBy": "2026-12-14T17:17:48.735Z",
-      "lastFailureAt": "2026-12-07T17:17:48.735Z",
-      "lastCheckedAt": "2026-12-07T17:17:48.735Z"
+      "reviewBy": "2026-12-15T16:57:43.508Z",
+      "lastFailureAt": "2026-12-08T16:57:43.508Z",
+      "lastCheckedAt": "2026-12-08T16:57:43.508Z"
     },
     {
       "id": "west-yorkshire-police-releases-rss",
@@ -4266,13 +4266,13 @@
         {
           "category": "blocked-or-auth",
           "message": "HTTP 401",
-          "at": "2026-12-07T17:17:48.735Z"
+          "at": "2026-12-08T16:57:43.508Z"
         }
       ],
       "replacementSuggestion": "",
-      "reviewBy": "2026-12-14T17:17:48.735Z",
-      "lastFailureAt": "2026-12-07T17:17:48.735Z",
-      "lastCheckedAt": "2026-12-07T17:17:48.735Z"
+      "reviewBy": "2026-12-15T16:57:43.508Z",
+      "lastFailureAt": "2026-12-08T16:57:43.508Z",
+      "lastCheckedAt": "2026-12-08T16:57:43.508Z"
     },
     {
       "id": "evening-shire",
@@ -4315,13 +4315,13 @@
         {
           "category": "network-failure",
           "message": "fetch failed",
-          "at": "2026-12-07T17:17:48.735Z"
+          "at": "2026-12-08T16:57:43.508Z"
         }
       ],
       "replacementSuggestion": "",
-      "reviewBy": "2026-12-14T17:17:48.735Z",
-      "lastFailureAt": "2026-12-07T17:17:48.735Z",
-      "lastCheckedAt": "2026-12-07T17:17:48.735Z"
+      "reviewBy": "2026-12-15T16:57:43.508Z",
+      "lastFailureAt": "2026-12-08T16:57:43.508Z",
+      "lastCheckedAt": "2026-12-08T16:57:43.508Z"
     },
     {
       "id": "tenura",
@@ -4364,13 +4364,13 @@
         {
           "category": "not-found-404",
           "message": "HTTP 404",
-          "at": "2026-12-07T17:17:48.735Z"
+          "at": "2026-12-08T16:57:43.508Z"
         }
       ],
       "replacementSuggestion": "",
-      "reviewBy": "2026-12-14T17:17:48.735Z",
-      "lastFailureAt": "2026-12-07T17:17:48.735Z",
-      "lastCheckedAt": "2026-12-07T17:17:48.735Z"
+      "reviewBy": "2026-12-15T16:57:43.508Z",
+      "lastFailureAt": "2026-12-08T16:57:43.508Z",
+      "lastCheckedAt": "2026-12-08T16:57:43.508Z"
     },
     {
       "id": "eppo-news-node-7",
@@ -4413,13 +4413,13 @@
         {
           "category": "not-found-404",
           "message": "HTTP 404",
-          "at": "2026-12-07T17:17:48.735Z"
+          "at": "2026-12-08T16:57:43.508Z"
         }
       ],
       "replacementSuggestion": "",
-      "reviewBy": "2026-12-14T17:17:48.735Z",
-      "lastFailureAt": "2026-12-07T17:17:48.735Z",
-      "lastCheckedAt": "2026-12-07T17:17:48.735Z"
+      "reviewBy": "2026-12-15T16:57:43.508Z",
+      "lastFailureAt": "2026-12-08T16:57:43.508Z",
+      "lastCheckedAt": "2026-12-08T16:57:43.508Z"
     },
     {
       "id": "eu-eppo-news",
@@ -4560,13 +4560,13 @@
         {
           "category": "anti-bot-protection",
           "message": "Blocked by anti-bot protection",
-          "at": "2026-12-07T17:17:48.735Z"
+          "at": "2026-12-08T16:57:43.508Z"
         }
       ],
       "replacementSuggestion": "",
-      "reviewBy": "2026-12-14T17:17:48.735Z",
-      "lastFailureAt": "2026-12-07T17:17:48.735Z",
-      "lastCheckedAt": "2026-12-07T17:17:48.735Z"
+      "reviewBy": "2026-12-15T16:57:43.508Z",
+      "lastFailureAt": "2026-12-08T16:57:43.508Z",
+      "lastCheckedAt": "2026-12-08T16:57:43.508Z"
     },
     {
       "id": "policia-nacional-news",
@@ -4609,13 +4609,13 @@
         {
           "category": "brittle-selectors-or-js-rendering",
           "message": "No items parsed from source payload",
-          "at": "2026-12-07T17:17:48.735Z"
+          "at": "2026-12-08T16:57:43.508Z"
         }
       ],
       "replacementSuggestion": "",
-      "reviewBy": "2026-12-14T17:17:48.735Z",
-      "lastFailureAt": "2026-12-07T17:17:48.735Z",
-      "lastCheckedAt": "2026-12-07T17:17:48.735Z"
+      "reviewBy": "2026-12-15T16:57:43.508Z",
+      "lastFailureAt": "2026-12-08T16:57:43.508Z",
+      "lastCheckedAt": "2026-12-08T16:57:43.508Z"
     },
     {
       "id": "mi5-news-rss-direct",
@@ -4707,13 +4707,13 @@
         {
           "category": "http-status-error",
           "message": "HTTP 520",
-          "at": "2026-12-07T17:17:48.735Z"
+          "at": "2026-12-08T16:57:43.508Z"
         }
       ],
       "replacementSuggestion": "",
-      "reviewBy": "2026-12-14T17:17:48.735Z",
-      "lastFailureAt": "2026-12-07T17:17:48.735Z",
-      "lastCheckedAt": "2026-12-07T17:17:48.735Z"
+      "reviewBy": "2026-12-15T16:57:43.508Z",
+      "lastFailureAt": "2026-12-08T16:57:43.508Z",
+      "lastCheckedAt": "2026-12-08T16:57:43.508Z"
     },
     {
       "id": "semibold",
@@ -4756,13 +4756,13 @@
         {
           "category": "http-status-error",
           "message": "HTTP 502",
-          "at": "2026-12-07T17:17:48.735Z"
+          "at": "2026-12-08T16:57:43.508Z"
         }
       ],
       "replacementSuggestion": "",
-      "reviewBy": "2026-12-14T17:17:48.735Z",
-      "lastFailureAt": "2026-12-07T17:17:48.735Z",
-      "lastCheckedAt": "2026-12-07T17:17:48.735Z"
+      "reviewBy": "2026-12-15T16:57:43.508Z",
+      "lastFailureAt": "2026-12-08T16:57:43.508Z",
+      "lastCheckedAt": "2026-12-08T16:57:43.508Z"
     },
     {
       "id": "north-middlesex-news",
@@ -5001,13 +5001,13 @@
         {
           "category": "not-found-404",
           "message": "HTTP 404",
-          "at": "2026-12-07T17:17:48.735Z"
+          "at": "2026-12-08T16:57:43.508Z"
         }
       ],
       "replacementSuggestion": "",
-      "reviewBy": "2026-12-14T17:17:48.735Z",
-      "lastFailureAt": "2026-12-07T17:17:48.735Z",
-      "lastCheckedAt": "2026-12-07T17:17:48.735Z"
+      "reviewBy": "2026-12-15T16:57:43.508Z",
+      "lastFailureAt": "2026-12-08T16:57:43.508Z",
+      "lastCheckedAt": "2026-12-08T16:57:43.508Z"
     },
     {
       "id": "pet-dk-english",
@@ -5148,13 +5148,13 @@
         {
           "category": "not-found-404",
           "message": "HTTP 404",
-          "at": "2026-12-07T17:17:48.735Z"
+          "at": "2026-12-08T16:57:43.508Z"
         }
       ],
       "replacementSuggestion": "",
-      "reviewBy": "2026-12-14T17:17:48.735Z",
-      "lastFailureAt": "2026-12-07T17:17:48.735Z",
-      "lastCheckedAt": "2026-12-07T17:17:48.735Z"
+      "reviewBy": "2026-12-15T16:57:43.508Z",
+      "lastFailureAt": "2026-12-08T16:57:43.508Z",
+      "lastCheckedAt": "2026-12-08T16:57:43.508Z"
     },
     {
       "id": "broadcastify-feeds-rss",
@@ -5197,13 +5197,13 @@
         {
           "category": "not-found-404",
           "message": "HTTP 404",
-          "at": "2026-12-07T17:17:48.735Z"
+          "at": "2026-12-08T16:57:43.508Z"
         }
       ],
       "replacementSuggestion": "",
-      "reviewBy": "2026-12-14T17:17:48.735Z",
-      "lastFailureAt": "2026-12-07T17:17:48.735Z",
-      "lastCheckedAt": "2026-12-07T17:17:48.735Z"
+      "reviewBy": "2026-12-15T16:57:43.508Z",
+      "lastFailureAt": "2026-12-08T16:57:43.508Z",
+      "lastCheckedAt": "2026-12-08T16:57:43.508Z"
     },
     {
       "id": "maritime-executive-rss",
@@ -5246,13 +5246,13 @@
         {
           "category": "not-found-404",
           "message": "HTTP 404",
-          "at": "2026-12-07T17:17:48.735Z"
+          "at": "2026-12-08T16:57:43.508Z"
         }
       ],
       "replacementSuggestion": "",
-      "reviewBy": "2026-12-14T17:17:48.735Z",
-      "lastFailureAt": "2026-12-07T17:17:48.735Z",
-      "lastCheckedAt": "2026-12-07T17:17:48.735Z"
+      "reviewBy": "2026-12-15T16:57:43.508Z",
+      "lastFailureAt": "2026-12-08T16:57:43.508Z",
+      "lastCheckedAt": "2026-12-08T16:57:43.508Z"
     },
     {
       "id": "godlike-productions-rss",
@@ -5295,13 +5295,13 @@
         {
           "category": "blocked-or-auth",
           "message": "HTTP 403",
-          "at": "2026-12-07T17:17:48.735Z"
+          "at": "2026-12-08T16:57:43.508Z"
         }
       ],
       "replacementSuggestion": "",
-      "reviewBy": "2026-12-14T17:17:48.735Z",
-      "lastFailureAt": "2026-12-07T17:17:48.735Z",
-      "lastCheckedAt": "2026-12-07T17:17:48.735Z"
+      "reviewBy": "2026-12-15T16:57:43.508Z",
+      "lastFailureAt": "2026-12-08T16:57:43.508Z",
+      "lastCheckedAt": "2026-12-08T16:57:43.508Z"
     },
     {
       "id": "moon-of-alabama-atom",
@@ -5344,13 +5344,13 @@
         {
           "category": "not-found-404",
           "message": "HTTP 404",
-          "at": "2026-12-07T17:17:48.735Z"
+          "at": "2026-12-08T16:57:43.508Z"
         }
       ],
       "replacementSuggestion": "",
-      "reviewBy": "2026-12-14T17:17:48.735Z",
-      "lastFailureAt": "2026-12-07T17:17:48.735Z",
-      "lastCheckedAt": "2026-12-07T17:17:48.735Z"
+      "reviewBy": "2026-12-15T16:57:43.508Z",
+      "lastFailureAt": "2026-12-08T16:57:43.508Z",
+      "lastCheckedAt": "2026-12-08T16:57:43.508Z"
     },
     {
       "id": "time-out-london-rss",
@@ -5393,13 +5393,13 @@
         {
           "category": "not-found-404",
           "message": "HTTP 404",
-          "at": "2026-12-07T17:17:48.735Z"
+          "at": "2026-12-08T16:57:43.508Z"
         }
       ],
       "replacementSuggestion": "",
-      "reviewBy": "2026-12-14T17:17:48.735Z",
-      "lastFailureAt": "2026-12-07T17:17:48.735Z",
-      "lastCheckedAt": "2026-12-07T17:17:48.735Z"
+      "reviewBy": "2026-12-15T16:57:43.508Z",
+      "lastFailureAt": "2026-12-08T16:57:43.508Z",
+      "lastCheckedAt": "2026-12-08T16:57:43.508Z"
     },
     {
       "id": "national-trust-news-rss",
@@ -5442,13 +5442,13 @@
         {
           "category": "not-found-404",
           "message": "HTTP 404",
-          "at": "2026-12-07T17:17:48.735Z"
+          "at": "2026-12-08T16:57:43.508Z"
         }
       ],
       "replacementSuggestion": "",
-      "reviewBy": "2026-12-14T17:17:48.735Z",
-      "lastFailureAt": "2026-12-07T17:17:48.735Z",
-      "lastCheckedAt": "2026-12-07T17:17:48.735Z"
+      "reviewBy": "2026-12-15T16:57:43.508Z",
+      "lastFailureAt": "2026-12-08T16:57:43.508Z",
+      "lastCheckedAt": "2026-12-08T16:57:43.508Z"
     },
     {
       "id": "visitbritain-rss",
@@ -5491,13 +5491,13 @@
         {
           "category": "blocked-or-auth",
           "message": "HTTP 403",
-          "at": "2026-12-07T17:17:48.735Z"
+          "at": "2026-12-08T16:57:43.508Z"
         }
       ],
       "replacementSuggestion": "",
-      "reviewBy": "2026-12-14T17:17:48.735Z",
-      "lastFailureAt": "2026-12-07T17:17:48.735Z",
-      "lastCheckedAt": "2026-12-07T17:17:48.735Z"
+      "reviewBy": "2026-12-15T16:57:43.508Z",
+      "lastFailureAt": "2026-12-08T16:57:43.508Z",
+      "lastCheckedAt": "2026-12-08T16:57:43.508Z"
     },
     {
       "id": "time-out-uk-rss",
@@ -5540,13 +5540,13 @@
         {
           "category": "not-found-404",
           "message": "HTTP 404",
-          "at": "2026-12-07T17:17:48.735Z"
+          "at": "2026-12-08T16:57:43.508Z"
         }
       ],
       "replacementSuggestion": "",
-      "reviewBy": "2026-12-14T17:17:48.735Z",
-      "lastFailureAt": "2026-12-07T17:17:48.735Z",
-      "lastCheckedAt": "2026-12-07T17:17:48.735Z"
+      "reviewBy": "2026-12-15T16:57:43.508Z",
+      "lastFailureAt": "2026-12-08T16:57:43.508Z",
+      "lastCheckedAt": "2026-12-08T16:57:43.508Z"
     },
     {
       "id": "cps-news-category-feed",
@@ -5589,13 +5589,13 @@
         {
           "category": "not-found-404",
           "message": "HTTP 404",
-          "at": "2026-12-07T17:17:48.735Z"
+          "at": "2026-12-08T16:57:43.508Z"
         }
       ],
       "replacementSuggestion": "",
-      "reviewBy": "2026-12-14T17:17:48.735Z",
-      "lastFailureAt": "2026-12-07T17:17:48.735Z",
-      "lastCheckedAt": "2026-12-07T17:17:48.735Z"
+      "reviewBy": "2026-12-15T16:57:43.508Z",
+      "lastFailureAt": "2026-12-08T16:57:43.508Z",
+      "lastCheckedAt": "2026-12-08T16:57:43.508Z"
     },
     {
       "id": "me-ministry-defence",
@@ -5659,16 +5659,11 @@
       "quarantinedAt": "2026-05-01T17:13:17.765Z",
       "lastErrorCategory": "network-failure",
       "lastErrorMessage": "fetch failed",
-      "consecutiveFailures": 97,
+      "consecutiveFailures": 98,
       "consecutiveTimeoutFailures": 0,
       "consecutiveBlockedFailures": 0,
       "consecutiveDeadUrlFailures": 0,
       "recentErrors": [
-        {
-          "category": "anti-bot-protection",
-          "message": "Blocked by anti-bot protection",
-          "at": "2026-10-30T10:55:55.135Z"
-        },
         {
           "category": "anti-bot-protection",
           "message": "Blocked by anti-bot protection",
@@ -5688,12 +5683,17 @@
           "category": "network-failure",
           "message": "fetch failed",
           "at": "2026-11-07T23:14:17.893Z"
+        },
+        {
+          "category": "network-failure",
+          "message": "fetch failed",
+          "at": "2026-12-08T16:57:43.508Z"
         }
       ],
       "replacementSuggestion": "",
-      "reviewBy": "2026-11-14T23:14:17.893Z",
-      "lastFailureAt": "2026-11-07T23:14:17.893Z",
-      "lastCheckedAt": "2026-11-07T23:14:17.893Z"
+      "reviewBy": "2026-12-15T16:57:43.508Z",
+      "lastFailureAt": "2026-12-08T16:57:43.508Z",
+      "lastCheckedAt": "2026-12-08T16:57:43.508Z"
     },
     {
       "id": "me-ministry-interior",
@@ -5708,16 +5708,11 @@
       "quarantinedAt": "2026-05-01T17:13:17.765Z",
       "lastErrorCategory": "network-failure",
       "lastErrorMessage": "fetch failed",
-      "consecutiveFailures": 97,
+      "consecutiveFailures": 98,
       "consecutiveTimeoutFailures": 0,
       "consecutiveBlockedFailures": 0,
       "consecutiveDeadUrlFailures": 0,
       "recentErrors": [
-        {
-          "category": "anti-bot-protection",
-          "message": "Blocked by anti-bot protection",
-          "at": "2026-10-30T10:55:55.135Z"
-        },
         {
           "category": "anti-bot-protection",
           "message": "Blocked by anti-bot protection",
@@ -5737,12 +5732,17 @@
           "category": "network-failure",
           "message": "fetch failed",
           "at": "2026-11-07T23:14:17.893Z"
+        },
+        {
+          "category": "network-failure",
+          "message": "fetch failed",
+          "at": "2026-12-08T16:57:43.508Z"
         }
       ],
       "replacementSuggestion": "",
-      "reviewBy": "2026-11-14T23:14:17.893Z",
-      "lastFailureAt": "2026-11-07T23:14:17.893Z",
-      "lastCheckedAt": "2026-11-07T23:14:17.893Z"
+      "reviewBy": "2026-12-15T16:57:43.508Z",
+      "lastFailureAt": "2026-12-08T16:57:43.508Z",
+      "lastCheckedAt": "2026-12-08T16:57:43.508Z"
     },
     {
       "id": "me-govme-all-news",
@@ -5757,16 +5757,11 @@
       "quarantinedAt": "2026-05-01T17:13:17.765Z",
       "lastErrorCategory": "network-failure",
       "lastErrorMessage": "fetch failed",
-      "consecutiveFailures": 97,
+      "consecutiveFailures": 98,
       "consecutiveTimeoutFailures": 0,
       "consecutiveBlockedFailures": 0,
       "consecutiveDeadUrlFailures": 0,
       "recentErrors": [
-        {
-          "category": "anti-bot-protection",
-          "message": "Blocked by anti-bot protection",
-          "at": "2026-10-30T10:55:55.135Z"
-        },
         {
           "category": "anti-bot-protection",
           "message": "Blocked by anti-bot protection",
@@ -5786,12 +5781,17 @@
           "category": "network-failure",
           "message": "fetch failed",
           "at": "2026-11-07T23:14:17.893Z"
+        },
+        {
+          "category": "network-failure",
+          "message": "fetch failed",
+          "at": "2026-12-08T16:57:43.508Z"
         }
       ],
       "replacementSuggestion": "",
-      "reviewBy": "2026-11-14T23:14:17.893Z",
-      "lastFailureAt": "2026-11-07T23:14:17.893Z",
-      "lastCheckedAt": "2026-11-07T23:14:17.893Z"
+      "reviewBy": "2026-12-15T16:57:43.508Z",
+      "lastFailureAt": "2026-12-08T16:57:43.508Z",
+      "lastCheckedAt": "2026-12-08T16:57:43.508Z"
     },
     {
       "id": "me-national-security-agency",
@@ -7472,16 +7472,11 @@
       "quarantinedAt": "2026-05-01T09:24:40.004Z",
       "lastErrorCategory": "anti-bot-protection",
       "lastErrorMessage": "Blocked by anti-bot protection",
-      "consecutiveFailures": 98,
+      "consecutiveFailures": 99,
       "consecutiveTimeoutFailures": 0,
-      "consecutiveBlockedFailures": 98,
+      "consecutiveBlockedFailures": 99,
       "consecutiveDeadUrlFailures": 0,
       "recentErrors": [
-        {
-          "category": "anti-bot-protection",
-          "message": "Blocked by anti-bot protection",
-          "at": "2026-10-30T10:55:55.135Z"
-        },
         {
           "category": "anti-bot-protection",
           "message": "Blocked by anti-bot protection",
@@ -7501,12 +7496,17 @@
           "category": "anti-bot-protection",
           "message": "Blocked by anti-bot protection",
           "at": "2026-11-07T23:14:17.893Z"
+        },
+        {
+          "category": "anti-bot-protection",
+          "message": "Blocked by anti-bot protection",
+          "at": "2026-12-08T16:57:43.508Z"
         }
       ],
       "replacementSuggestion": "",
-      "reviewBy": "2026-11-14T23:14:17.893Z",
-      "lastFailureAt": "2026-11-07T23:14:17.893Z",
-      "lastCheckedAt": "2026-11-07T23:14:17.893Z"
+      "reviewBy": "2026-12-15T16:57:43.508Z",
+      "lastFailureAt": "2026-12-08T16:57:43.508Z",
+      "lastCheckedAt": "2026-12-08T16:57:43.508Z"
     },
     {
       "id": "ct-policing-north-west",
@@ -8109,16 +8109,11 @@
       "quarantinedAt": "2026-05-01T07:23:12.181Z",
       "lastErrorCategory": "blocked-or-auth",
       "lastErrorMessage": "HTTP 403",
-      "consecutiveFailures": 98,
+      "consecutiveFailures": 99,
       "consecutiveTimeoutFailures": 0,
-      "consecutiveBlockedFailures": 84,
+      "consecutiveBlockedFailures": 85,
       "consecutiveDeadUrlFailures": 0,
       "recentErrors": [
-        {
-          "category": "blocked-or-auth",
-          "message": "HTTP 403",
-          "at": "2026-10-30T10:55:55.135Z"
-        },
         {
           "category": "blocked-or-auth",
           "message": "HTTP 403",
@@ -8138,12 +8133,17 @@
           "category": "blocked-or-auth",
           "message": "HTTP 403",
           "at": "2026-11-07T23:14:17.893Z"
+        },
+        {
+          "category": "blocked-or-auth",
+          "message": "HTTP 403",
+          "at": "2026-12-08T16:57:43.508Z"
         }
       ],
       "replacementSuggestion": "",
-      "reviewBy": "2026-11-14T23:14:17.893Z",
-      "lastFailureAt": "2026-11-07T23:14:17.893Z",
-      "lastCheckedAt": "2026-11-07T23:14:17.893Z"
+      "reviewBy": "2026-12-15T16:57:43.508Z",
+      "lastFailureAt": "2026-12-08T16:57:43.508Z",
+      "lastCheckedAt": "2026-12-08T16:57:43.508Z"
     },
     {
       "id": "pst-no-english",
@@ -8697,16 +8697,11 @@
       "quarantinedAt": "2026-05-01T07:23:12.181Z",
       "lastErrorCategory": "blocked-or-auth",
       "lastErrorMessage": "HTTP 403",
-      "consecutiveFailures": 98,
+      "consecutiveFailures": 99,
       "consecutiveTimeoutFailures": 0,
-      "consecutiveBlockedFailures": 98,
+      "consecutiveBlockedFailures": 99,
       "consecutiveDeadUrlFailures": 0,
       "recentErrors": [
-        {
-          "category": "blocked-or-auth",
-          "message": "HTTP 403",
-          "at": "2026-10-30T10:55:55.135Z"
-        },
         {
           "category": "blocked-or-auth",
           "message": "HTTP 403",
@@ -8726,12 +8721,17 @@
           "category": "blocked-or-auth",
           "message": "HTTP 403",
           "at": "2026-11-07T23:14:17.893Z"
+        },
+        {
+          "category": "blocked-or-auth",
+          "message": "HTTP 403",
+          "at": "2026-12-08T16:57:43.508Z"
         }
       ],
       "replacementSuggestion": "",
-      "reviewBy": "2026-11-14T23:14:17.893Z",
-      "lastFailureAt": "2026-11-07T23:14:17.893Z",
-      "lastCheckedAt": "2026-11-07T23:14:17.893Z"
+      "reviewBy": "2026-12-15T16:57:43.508Z",
+      "lastFailureAt": "2026-12-08T16:57:43.508Z",
+      "lastCheckedAt": "2026-12-08T16:57:43.508Z"
     },
     {
       "id": "city-of-london-police-news-html",
@@ -10636,13 +10636,13 @@
         {
           "category": "blocked-or-auth",
           "message": "HTTP 403",
-          "at": "2026-12-07T17:17:48.735Z"
+          "at": "2026-12-08T16:57:43.508Z"
         }
       ],
       "replacementSuggestion": "",
-      "reviewBy": "2026-12-14T17:17:48.735Z",
-      "lastFailureAt": "2026-12-07T17:17:48.735Z",
-      "lastCheckedAt": "2026-12-07T17:17:48.735Z"
+      "reviewBy": "2026-12-15T16:57:43.508Z",
+      "lastFailureAt": "2026-12-08T16:57:43.508Z",
+      "lastCheckedAt": "2026-12-08T16:57:43.508Z"
     },
     {
       "id": "south-wales-police-news",
@@ -10655,13 +10655,18 @@
       "status": "auto-quarantined",
       "reason": "Access protection added — errors alternate between auth blocks and anti-bot; consider Playwright fallback or new endpoint",
       "quarantinedAt": "2026-04-30T23:05:08.470Z",
-      "lastErrorCategory": "blocked-or-auth",
-      "lastErrorMessage": "HTTP 403",
-      "consecutiveFailures": 99,
+      "lastErrorCategory": "anti-bot-protection",
+      "lastErrorMessage": "Blocked by anti-bot protection",
+      "consecutiveFailures": 98,
       "consecutiveTimeoutFailures": 0,
-      "consecutiveBlockedFailures": 99,
+      "consecutiveBlockedFailures": 98,
       "consecutiveDeadUrlFailures": 0,
       "recentErrors": [
+        {
+          "category": "blocked-or-auth",
+          "message": "HTTP 403",
+          "at": "2026-10-30T10:55:55.135Z"
+        },
         {
           "category": "blocked-or-auth",
           "message": "HTTP 403",
@@ -10681,17 +10686,12 @@
           "category": "anti-bot-protection",
           "message": "Blocked by anti-bot protection",
           "at": "2026-11-07T23:14:17.893Z"
-        },
-        {
-          "category": "blocked-or-auth",
-          "message": "HTTP 403",
-          "at": "2026-12-07T17:17:48.735Z"
         }
       ],
       "replacementSuggestion": "",
-      "reviewBy": "2026-12-14T17:17:48.735Z",
-      "lastFailureAt": "2026-12-07T17:17:48.735Z",
-      "lastCheckedAt": "2026-12-07T17:17:48.735Z"
+      "reviewBy": "2026-11-14T23:14:17.893Z",
+      "lastFailureAt": "2026-11-07T23:14:17.893Z",
+      "lastCheckedAt": "2026-11-07T23:14:17.893Z"
     },
     {
       "id": "south-yorkshire-police-news",
@@ -10704,13 +10704,18 @@
       "status": "auto-quarantined",
       "reason": "Access protection added — errors alternate between auth blocks and anti-bot; consider Playwright fallback or new endpoint",
       "quarantinedAt": "2026-04-30T23:05:08.470Z",
-      "lastErrorCategory": "blocked-or-auth",
-      "lastErrorMessage": "HTTP 403",
-      "consecutiveFailures": 99,
+      "lastErrorCategory": "anti-bot-protection",
+      "lastErrorMessage": "Blocked by anti-bot protection",
+      "consecutiveFailures": 98,
       "consecutiveTimeoutFailures": 0,
-      "consecutiveBlockedFailures": 99,
+      "consecutiveBlockedFailures": 98,
       "consecutiveDeadUrlFailures": 0,
       "recentErrors": [
+        {
+          "category": "blocked-or-auth",
+          "message": "HTTP 403",
+          "at": "2026-10-30T10:55:55.135Z"
+        },
         {
           "category": "blocked-or-auth",
           "message": "HTTP 403",
@@ -10730,17 +10735,12 @@
           "category": "anti-bot-protection",
           "message": "Blocked by anti-bot protection",
           "at": "2026-11-07T23:14:17.893Z"
-        },
-        {
-          "category": "blocked-or-auth",
-          "message": "HTTP 403",
-          "at": "2026-12-07T17:17:48.735Z"
         }
       ],
       "replacementSuggestion": "",
-      "reviewBy": "2026-12-14T17:17:48.735Z",
-      "lastFailureAt": "2026-12-07T17:17:48.735Z",
-      "lastCheckedAt": "2026-12-07T17:17:48.735Z"
+      "reviewBy": "2026-11-14T23:14:17.893Z",
+      "lastFailureAt": "2026-11-07T23:14:17.893Z",
+      "lastCheckedAt": "2026-11-07T23:14:17.893Z"
     },
     {
       "id": "staffordshire-police-news",
@@ -10753,13 +10753,18 @@
       "status": "auto-quarantined",
       "reason": "Access protection added — errors alternate between auth blocks and anti-bot; consider Playwright fallback or new endpoint",
       "quarantinedAt": "2026-04-30T23:05:08.470Z",
-      "lastErrorCategory": "blocked-or-auth",
-      "lastErrorMessage": "HTTP 403",
-      "consecutiveFailures": 99,
+      "lastErrorCategory": "anti-bot-protection",
+      "lastErrorMessage": "Blocked by anti-bot protection",
+      "consecutiveFailures": 98,
       "consecutiveTimeoutFailures": 0,
-      "consecutiveBlockedFailures": 99,
+      "consecutiveBlockedFailures": 98,
       "consecutiveDeadUrlFailures": 0,
       "recentErrors": [
+        {
+          "category": "blocked-or-auth",
+          "message": "HTTP 403",
+          "at": "2026-10-30T10:55:55.135Z"
+        },
         {
           "category": "blocked-or-auth",
           "message": "HTTP 403",
@@ -10779,17 +10784,12 @@
           "category": "anti-bot-protection",
           "message": "Blocked by anti-bot protection",
           "at": "2026-11-07T23:14:17.893Z"
-        },
-        {
-          "category": "blocked-or-auth",
-          "message": "HTTP 403",
-          "at": "2026-12-07T17:17:48.735Z"
         }
       ],
       "replacementSuggestion": "",
-      "reviewBy": "2026-12-14T17:17:48.735Z",
-      "lastFailureAt": "2026-12-07T17:17:48.735Z",
-      "lastCheckedAt": "2026-12-07T17:17:48.735Z"
+      "reviewBy": "2026-11-14T23:14:17.893Z",
+      "lastFailureAt": "2026-11-07T23:14:17.893Z",
+      "lastCheckedAt": "2026-11-07T23:14:17.893Z"
     },
     {
       "id": "staffordshire-police-staffordshire-news",
@@ -10802,13 +10802,18 @@
       "status": "auto-quarantined",
       "reason": "Access protection added — errors alternate between auth blocks and anti-bot; consider Playwright fallback or new endpoint",
       "quarantinedAt": "2026-04-30T23:05:08.470Z",
-      "lastErrorCategory": "blocked-or-auth",
-      "lastErrorMessage": "HTTP 403",
-      "consecutiveFailures": 99,
+      "lastErrorCategory": "anti-bot-protection",
+      "lastErrorMessage": "Blocked by anti-bot protection",
+      "consecutiveFailures": 98,
       "consecutiveTimeoutFailures": 0,
-      "consecutiveBlockedFailures": 99,
+      "consecutiveBlockedFailures": 98,
       "consecutiveDeadUrlFailures": 0,
       "recentErrors": [
+        {
+          "category": "blocked-or-auth",
+          "message": "HTTP 403",
+          "at": "2026-10-30T10:55:55.135Z"
+        },
         {
           "category": "blocked-or-auth",
           "message": "HTTP 403",
@@ -10828,17 +10833,12 @@
           "category": "anti-bot-protection",
           "message": "Blocked by anti-bot protection",
           "at": "2026-11-07T23:14:17.893Z"
-        },
-        {
-          "category": "blocked-or-auth",
-          "message": "HTTP 403",
-          "at": "2026-12-07T17:17:48.735Z"
         }
       ],
       "replacementSuggestion": "",
-      "reviewBy": "2026-12-14T17:17:48.735Z",
-      "lastFailureAt": "2026-12-07T17:17:48.735Z",
-      "lastCheckedAt": "2026-12-07T17:17:48.735Z"
+      "reviewBy": "2026-11-14T23:14:17.893Z",
+      "lastFailureAt": "2026-11-07T23:14:17.893Z",
+      "lastCheckedAt": "2026-11-07T23:14:17.893Z"
     },
     {
       "id": "suffolk-constabulary-news",
@@ -10853,11 +10853,16 @@
       "quarantinedAt": "2026-04-30T23:05:08.470Z",
       "lastErrorCategory": "blocked-or-auth",
       "lastErrorMessage": "HTTP 403",
-      "consecutiveFailures": 99,
+      "consecutiveFailures": 98,
       "consecutiveTimeoutFailures": 0,
-      "consecutiveBlockedFailures": 99,
+      "consecutiveBlockedFailures": 98,
       "consecutiveDeadUrlFailures": 0,
       "recentErrors": [
+        {
+          "category": "blocked-or-auth",
+          "message": "HTTP 403",
+          "at": "2026-10-30T10:55:55.135Z"
+        },
         {
           "category": "blocked-or-auth",
           "message": "HTTP 403",
@@ -10877,17 +10882,12 @@
           "category": "blocked-or-auth",
           "message": "HTTP 403",
           "at": "2026-11-07T23:14:17.893Z"
-        },
-        {
-          "category": "blocked-or-auth",
-          "message": "HTTP 403",
-          "at": "2026-12-07T17:17:48.735Z"
         }
       ],
       "replacementSuggestion": "",
-      "reviewBy": "2026-12-14T17:17:48.735Z",
-      "lastFailureAt": "2026-12-07T17:17:48.735Z",
-      "lastCheckedAt": "2026-12-07T17:17:48.735Z"
+      "reviewBy": "2026-11-14T23:14:17.893Z",
+      "lastFailureAt": "2026-11-07T23:14:17.893Z",
+      "lastCheckedAt": "2026-11-07T23:14:17.893Z"
     },
     {
       "id": "surrey-police-news",
@@ -10902,11 +10902,16 @@
       "quarantinedAt": "2026-04-30T23:05:08.470Z",
       "lastErrorCategory": "blocked-or-auth",
       "lastErrorMessage": "HTTP 403",
-      "consecutiveFailures": 99,
+      "consecutiveFailures": 98,
       "consecutiveTimeoutFailures": 0,
-      "consecutiveBlockedFailures": 99,
+      "consecutiveBlockedFailures": 98,
       "consecutiveDeadUrlFailures": 0,
       "recentErrors": [
+        {
+          "category": "blocked-or-auth",
+          "message": "HTTP 403",
+          "at": "2026-10-30T10:55:55.135Z"
+        },
         {
           "category": "blocked-or-auth",
           "message": "HTTP 403",
@@ -10926,17 +10931,12 @@
           "category": "blocked-or-auth",
           "message": "HTTP 403",
           "at": "2026-11-07T23:14:17.893Z"
-        },
-        {
-          "category": "blocked-or-auth",
-          "message": "HTTP 403",
-          "at": "2026-12-07T17:17:48.735Z"
         }
       ],
       "replacementSuggestion": "",
-      "reviewBy": "2026-12-14T17:17:48.735Z",
-      "lastFailureAt": "2026-12-07T17:17:48.735Z",
-      "lastCheckedAt": "2026-12-07T17:17:48.735Z"
+      "reviewBy": "2026-11-14T23:14:17.893Z",
+      "lastFailureAt": "2026-11-07T23:14:17.893Z",
+      "lastCheckedAt": "2026-11-07T23:14:17.893Z"
     },
     {
       "id": "sussex-police-news",
@@ -10951,11 +10951,16 @@
       "quarantinedAt": "2026-04-30T23:05:08.470Z",
       "lastErrorCategory": "blocked-or-auth",
       "lastErrorMessage": "HTTP 403",
-      "consecutiveFailures": 99,
+      "consecutiveFailures": 98,
       "consecutiveTimeoutFailures": 0,
-      "consecutiveBlockedFailures": 99,
+      "consecutiveBlockedFailures": 98,
       "consecutiveDeadUrlFailures": 0,
       "recentErrors": [
+        {
+          "category": "blocked-or-auth",
+          "message": "HTTP 403",
+          "at": "2026-10-30T10:55:55.135Z"
+        },
         {
           "category": "blocked-or-auth",
           "message": "HTTP 403",
@@ -10975,17 +10980,12 @@
           "category": "blocked-or-auth",
           "message": "HTTP 403",
           "at": "2026-11-07T23:14:17.893Z"
-        },
-        {
-          "category": "blocked-or-auth",
-          "message": "HTTP 403",
-          "at": "2026-12-07T17:17:48.735Z"
         }
       ],
       "replacementSuggestion": "",
-      "reviewBy": "2026-12-14T17:17:48.735Z",
-      "lastFailureAt": "2026-12-07T17:17:48.735Z",
-      "lastCheckedAt": "2026-12-07T17:17:48.735Z"
+      "reviewBy": "2026-11-14T23:14:17.893Z",
+      "lastFailureAt": "2026-11-07T23:14:17.893Z",
+      "lastCheckedAt": "2026-11-07T23:14:17.893Z"
     },
     {
       "id": "thames-valley-police-news",
@@ -11000,11 +11000,16 @@
       "quarantinedAt": "2026-04-30T23:05:08.470Z",
       "lastErrorCategory": "blocked-or-auth",
       "lastErrorMessage": "HTTP 403",
-      "consecutiveFailures": 99,
+      "consecutiveFailures": 98,
       "consecutiveTimeoutFailures": 0,
-      "consecutiveBlockedFailures": 99,
+      "consecutiveBlockedFailures": 98,
       "consecutiveDeadUrlFailures": 0,
       "recentErrors": [
+        {
+          "category": "blocked-or-auth",
+          "message": "HTTP 403",
+          "at": "2026-10-30T10:55:55.135Z"
+        },
         {
           "category": "blocked-or-auth",
           "message": "HTTP 403",
@@ -11024,17 +11029,12 @@
           "category": "blocked-or-auth",
           "message": "HTTP 403",
           "at": "2026-11-07T23:14:17.893Z"
-        },
-        {
-          "category": "blocked-or-auth",
-          "message": "HTTP 403",
-          "at": "2026-12-07T17:17:48.735Z"
         }
       ],
       "replacementSuggestion": "",
-      "reviewBy": "2026-12-14T17:17:48.735Z",
-      "lastFailureAt": "2026-12-07T17:17:48.735Z",
-      "lastCheckedAt": "2026-12-07T17:17:48.735Z"
+      "reviewBy": "2026-11-14T23:14:17.893Z",
+      "lastFailureAt": "2026-11-07T23:14:17.893Z",
+      "lastCheckedAt": "2026-11-07T23:14:17.893Z"
     },
     {
       "id": "thames-valley-police-news-html",
@@ -11049,11 +11049,16 @@
       "quarantinedAt": "2026-04-30T23:05:08.470Z",
       "lastErrorCategory": "blocked-or-auth",
       "lastErrorMessage": "HTTP 403",
-      "consecutiveFailures": 99,
+      "consecutiveFailures": 98,
       "consecutiveTimeoutFailures": 0,
-      "consecutiveBlockedFailures": 99,
+      "consecutiveBlockedFailures": 98,
       "consecutiveDeadUrlFailures": 0,
       "recentErrors": [
+        {
+          "category": "blocked-or-auth",
+          "message": "HTTP 403",
+          "at": "2026-10-30T10:55:55.135Z"
+        },
         {
           "category": "blocked-or-auth",
           "message": "HTTP 403",
@@ -11073,17 +11078,12 @@
           "category": "blocked-or-auth",
           "message": "HTTP 403",
           "at": "2026-11-07T23:14:17.893Z"
-        },
-        {
-          "category": "blocked-or-auth",
-          "message": "HTTP 403",
-          "at": "2026-12-07T17:17:48.735Z"
         }
       ],
       "replacementSuggestion": "",
-      "reviewBy": "2026-12-14T17:17:48.735Z",
-      "lastFailureAt": "2026-12-07T17:17:48.735Z",
-      "lastCheckedAt": "2026-12-07T17:17:48.735Z"
+      "reviewBy": "2026-11-14T23:14:17.893Z",
+      "lastFailureAt": "2026-11-07T23:14:17.893Z",
+      "lastCheckedAt": "2026-11-07T23:14:17.893Z"
     },
     {
       "id": "west-mercia-police-news-html",
@@ -11098,11 +11098,16 @@
       "quarantinedAt": "2026-04-30T23:05:08.470Z",
       "lastErrorCategory": "blocked-or-auth",
       "lastErrorMessage": "HTTP 403",
-      "consecutiveFailures": 99,
+      "consecutiveFailures": 98,
       "consecutiveTimeoutFailures": 0,
-      "consecutiveBlockedFailures": 99,
+      "consecutiveBlockedFailures": 98,
       "consecutiveDeadUrlFailures": 0,
       "recentErrors": [
+        {
+          "category": "blocked-or-auth",
+          "message": "HTTP 403",
+          "at": "2026-10-30T10:55:55.135Z"
+        },
         {
           "category": "blocked-or-auth",
           "message": "HTTP 403",
@@ -11122,17 +11127,12 @@
           "category": "blocked-or-auth",
           "message": "HTTP 403",
           "at": "2026-11-07T23:14:17.893Z"
-        },
-        {
-          "category": "blocked-or-auth",
-          "message": "HTTP 403",
-          "at": "2026-12-07T17:17:48.735Z"
         }
       ],
       "replacementSuggestion": "",
-      "reviewBy": "2026-12-14T17:17:48.735Z",
-      "lastFailureAt": "2026-12-07T17:17:48.735Z",
-      "lastCheckedAt": "2026-12-07T17:17:48.735Z"
+      "reviewBy": "2026-11-14T23:14:17.893Z",
+      "lastFailureAt": "2026-11-07T23:14:17.893Z",
+      "lastCheckedAt": "2026-11-07T23:14:17.893Z"
     },
     {
       "id": "west-midlands-police-news",
@@ -11147,11 +11147,16 @@
       "quarantinedAt": "2026-04-30T23:05:08.470Z",
       "lastErrorCategory": "blocked-or-auth",
       "lastErrorMessage": "HTTP 403",
-      "consecutiveFailures": 99,
+      "consecutiveFailures": 98,
       "consecutiveTimeoutFailures": 0,
-      "consecutiveBlockedFailures": 99,
+      "consecutiveBlockedFailures": 98,
       "consecutiveDeadUrlFailures": 0,
       "recentErrors": [
+        {
+          "category": "blocked-or-auth",
+          "message": "HTTP 403",
+          "at": "2026-10-30T10:55:55.135Z"
+        },
         {
           "category": "blocked-or-auth",
           "message": "HTTP 403",
@@ -11171,17 +11176,12 @@
           "category": "blocked-or-auth",
           "message": "HTTP 403",
           "at": "2026-11-07T23:14:17.893Z"
-        },
-        {
-          "category": "blocked-or-auth",
-          "message": "HTTP 403",
-          "at": "2026-12-07T17:17:48.735Z"
         }
       ],
       "replacementSuggestion": "",
-      "reviewBy": "2026-12-14T17:17:48.735Z",
-      "lastFailureAt": "2026-12-07T17:17:48.735Z",
-      "lastCheckedAt": "2026-12-07T17:17:48.735Z"
+      "reviewBy": "2026-11-14T23:14:17.893Z",
+      "lastFailureAt": "2026-11-07T23:14:17.893Z",
+      "lastCheckedAt": "2026-11-07T23:14:17.893Z"
     },
     {
       "id": "wiltshire-police-news",
@@ -11196,11 +11196,16 @@
       "quarantinedAt": "2026-04-30T23:05:08.470Z",
       "lastErrorCategory": "blocked-or-auth",
       "lastErrorMessage": "HTTP 403",
-      "consecutiveFailures": 99,
+      "consecutiveFailures": 98,
       "consecutiveTimeoutFailures": 0,
-      "consecutiveBlockedFailures": 99,
+      "consecutiveBlockedFailures": 98,
       "consecutiveDeadUrlFailures": 0,
       "recentErrors": [
+        {
+          "category": "blocked-or-auth",
+          "message": "HTTP 403",
+          "at": "2026-10-30T10:55:55.135Z"
+        },
         {
           "category": "blocked-or-auth",
           "message": "HTTP 403",
@@ -11220,17 +11225,12 @@
           "category": "blocked-or-auth",
           "message": "HTTP 403",
           "at": "2026-11-07T23:14:17.893Z"
-        },
-        {
-          "category": "blocked-or-auth",
-          "message": "HTTP 403",
-          "at": "2026-12-07T17:17:48.735Z"
         }
       ],
       "replacementSuggestion": "",
-      "reviewBy": "2026-12-14T17:17:48.735Z",
-      "lastFailureAt": "2026-12-07T17:17:48.735Z",
-      "lastCheckedAt": "2026-12-07T17:17:48.735Z"
+      "reviewBy": "2026-11-14T23:14:17.893Z",
+      "lastFailureAt": "2026-11-07T23:14:17.893Z",
+      "lastCheckedAt": "2026-11-07T23:14:17.893Z"
     },
     {
       "id": "uk-btp-england-news",
@@ -11243,11 +11243,11 @@
       "status": "auto-quarantined",
       "reason": "Access protection added — consistent 401/403 blocks; consider new endpoint",
       "quarantinedAt": "2026-04-30T23:05:08.470Z",
-      "lastErrorCategory": "blocked-or-auth",
-      "lastErrorMessage": "HTTP 403",
+      "lastErrorCategory": "brittle-selectors-or-js-rendering",
+      "lastErrorMessage": "Playwright browser not installed: browser. Type.launch: Executable doesn't exist at /home/runner/.cache/ms-playwright/chromium_headless_shell-1217/chrome-headless-shell-linux64/chrome-headless-shell ╔════════════════════════════════════════════════════════════╗ ║ Looks like Playwright was just installed or updated. ║ ║ Please run the following command to download new browsers: ║ ║ ║ ║ npx playwright install ║ ║ ║ ║ <3 Playwright Team ║ ╚════════════════════════════════════════════════════════════╝",
       "consecutiveFailures": 99,
       "consecutiveTimeoutFailures": 0,
-      "consecutiveBlockedFailures": 99,
+      "consecutiveBlockedFailures": 0,
       "consecutiveDeadUrlFailures": 0,
       "recentErrors": [
         {
@@ -11271,15 +11271,15 @@
           "at": "2026-11-07T23:14:17.893Z"
         },
         {
-          "category": "blocked-or-auth",
-          "message": "HTTP 403",
-          "at": "2026-12-07T17:17:48.735Z"
+          "category": "brittle-selectors-or-js-rendering",
+          "message": "Playwright browser not installed: browserType.launch: Executable doesn't exist at /home/runner/.cache/ms-playwright/chromium_headless_shell-1217/chrome-headless-shell-linux64/chrome-headless-shell\n╔════════════════════════════════════════════════════════════╗\n║ Looks like Playwright was just installed or updated.       ║\n║ Please run the following command to download new browsers: ║\n║                                                            ║\n║     npx playwright install                                 ║\n║                                                            ║\n║ <3 Playwright Team                                         ║\n╚════════════════════════════════════════════════════════════╝",
+          "at": "2026-12-08T16:57:43.508Z"
         }
       ],
       "replacementSuggestion": "",
-      "reviewBy": "2026-12-14T17:17:48.735Z",
-      "lastFailureAt": "2026-12-07T17:17:48.735Z",
-      "lastCheckedAt": "2026-12-07T17:17:48.735Z"
+      "reviewBy": "2026-12-15T16:57:43.508Z",
+      "lastFailureAt": "2026-12-08T16:57:43.508Z",
+      "lastCheckedAt": "2026-12-08T16:57:43.508Z"
     },
     {
       "id": "uk-city-london-police-news",
@@ -11322,13 +11322,13 @@
         {
           "category": "blocked-or-auth",
           "message": "HTTP 403",
-          "at": "2026-12-07T17:17:48.735Z"
+          "at": "2026-12-08T16:57:43.508Z"
         }
       ],
       "replacementSuggestion": "",
-      "reviewBy": "2026-12-14T17:17:48.735Z",
-      "lastFailureAt": "2026-12-07T17:17:48.735Z",
-      "lastCheckedAt": "2026-12-07T17:17:48.735Z"
+      "reviewBy": "2026-12-15T16:57:43.508Z",
+      "lastFailureAt": "2026-12-08T16:57:43.508Z",
+      "lastCheckedAt": "2026-12-08T16:57:43.508Z"
     },
     {
       "id": "uk-city-london-police-fraud",
@@ -11371,13 +11371,13 @@
         {
           "category": "blocked-or-auth",
           "message": "HTTP 403",
-          "at": "2026-12-07T17:17:48.735Z"
+          "at": "2026-12-08T16:57:43.508Z"
         }
       ],
       "replacementSuggestion": "",
-      "reviewBy": "2026-12-14T17:17:48.735Z",
-      "lastFailureAt": "2026-12-07T17:17:48.735Z",
-      "lastCheckedAt": "2026-12-07T17:17:48.735Z"
+      "reviewBy": "2026-12-15T16:57:43.508Z",
+      "lastFailureAt": "2026-12-08T16:57:43.508Z",
+      "lastCheckedAt": "2026-12-08T16:57:43.508Z"
     },
     {
       "id": "uk-west-mercia-police-news",
@@ -11420,13 +11420,13 @@
         {
           "category": "blocked-or-auth",
           "message": "HTTP 403",
-          "at": "2026-12-07T17:17:48.735Z"
+          "at": "2026-12-08T16:57:43.508Z"
         }
       ],
       "replacementSuggestion": "",
-      "reviewBy": "2026-12-14T17:17:48.735Z",
-      "lastFailureAt": "2026-12-07T17:17:48.735Z",
-      "lastCheckedAt": "2026-12-07T17:17:48.735Z"
+      "reviewBy": "2026-12-15T16:57:43.508Z",
+      "lastFailureAt": "2026-12-08T16:57:43.508Z",
+      "lastCheckedAt": "2026-12-08T16:57:43.508Z"
     },
     {
       "id": "uk-british-transport-police-search",
@@ -11469,13 +11469,13 @@
         {
           "category": "blocked-or-auth",
           "message": "HTTP 403",
-          "at": "2026-12-07T17:17:48.735Z"
+          "at": "2026-12-08T16:57:43.508Z"
         }
       ],
       "replacementSuggestion": "",
-      "reviewBy": "2026-12-14T17:17:48.735Z",
-      "lastFailureAt": "2026-12-07T17:17:48.735Z",
-      "lastCheckedAt": "2026-12-07T17:17:48.735Z"
+      "reviewBy": "2026-12-15T16:57:43.508Z",
+      "lastFailureAt": "2026-12-08T16:57:43.508Z",
+      "lastCheckedAt": "2026-12-08T16:57:43.508Z"
     },
     {
       "id": "mi5-terrorism-news-category",
@@ -11518,13 +11518,13 @@
         {
           "category": "blocked-or-auth",
           "message": "HTTP 403",
-          "at": "2026-12-07T17:17:48.735Z"
+          "at": "2026-12-08T16:57:43.508Z"
         }
       ],
       "replacementSuggestion": "",
-      "reviewBy": "2026-12-14T17:17:48.735Z",
-      "lastFailureAt": "2026-12-07T17:17:48.735Z",
-      "lastCheckedAt": "2026-12-07T17:17:48.735Z"
+      "reviewBy": "2026-12-15T16:57:43.508Z",
+      "lastFailureAt": "2026-12-08T16:57:43.508Z",
+      "lastCheckedAt": "2026-12-08T16:57:43.508Z"
     },
     {
       "id": "sk-sis-news",
@@ -11763,13 +11763,13 @@
         {
           "category": "not-found-404",
           "message": "HTTP 404",
-          "at": "2026-12-07T17:17:48.735Z"
+          "at": "2026-12-08T16:57:43.508Z"
         }
       ],
       "replacementSuggestion": "",
-      "reviewBy": "2026-12-14T17:17:48.735Z",
-      "lastFailureAt": "2026-12-07T17:17:48.735Z",
-      "lastCheckedAt": "2026-12-07T17:17:48.735Z"
+      "reviewBy": "2026-12-15T16:57:43.508Z",
+      "lastFailureAt": "2026-12-08T16:57:43.508Z",
+      "lastCheckedAt": "2026-12-08T16:57:43.508Z"
     },
     {
       "id": "de-bdk-bka-rss",
@@ -11812,13 +11812,13 @@
         {
           "category": "brittle-selectors-or-js-rendering",
           "message": "No items parsed from source payload",
-          "at": "2026-12-07T17:17:48.735Z"
+          "at": "2026-12-08T16:57:43.508Z"
         }
       ],
       "replacementSuggestion": "",
-      "reviewBy": "2026-12-14T17:17:48.735Z",
-      "lastFailureAt": "2026-12-07T17:17:48.735Z",
-      "lastCheckedAt": "2026-12-07T17:17:48.735Z"
+      "reviewBy": "2026-12-15T16:57:43.508Z",
+      "lastFailureAt": "2026-12-08T16:57:43.508Z",
+      "lastCheckedAt": "2026-12-08T16:57:43.508Z"
     },
     {
       "id": "de-bayern-police-press",
@@ -11833,16 +11833,11 @@
       "quarantinedAt": "2026-04-30T15:47:12.538Z",
       "lastErrorCategory": "brittle-selectors-or-js-rendering",
       "lastErrorMessage": "No items parsed from source payload",
-      "consecutiveFailures": 98,
+      "consecutiveFailures": 99,
       "consecutiveTimeoutFailures": 0,
       "consecutiveBlockedFailures": 0,
       "consecutiveDeadUrlFailures": 0,
       "recentErrors": [
-        {
-          "category": "brittle-selectors-or-js-rendering",
-          "message": "No items parsed from source payload",
-          "at": "2026-10-30T10:55:55.135Z"
-        },
         {
           "category": "brittle-selectors-or-js-rendering",
           "message": "No items parsed from source payload",
@@ -11862,12 +11857,17 @@
           "category": "brittle-selectors-or-js-rendering",
           "message": "No items parsed from source payload",
           "at": "2026-11-07T23:14:17.893Z"
+        },
+        {
+          "category": "brittle-selectors-or-js-rendering",
+          "message": "No items parsed from source payload",
+          "at": "2026-12-08T16:57:43.508Z"
         }
       ],
       "replacementSuggestion": "",
-      "reviewBy": "2026-11-14T23:14:17.893Z",
-      "lastFailureAt": "2026-11-07T23:14:17.893Z",
-      "lastCheckedAt": "2026-11-07T23:14:17.893Z"
+      "reviewBy": "2026-12-15T16:57:43.508Z",
+      "lastFailureAt": "2026-12-08T16:57:43.508Z",
+      "lastCheckedAt": "2026-12-08T16:57:43.508Z"
     },
     {
       "id": "tech-against-terrorism-podcast",
@@ -11910,13 +11910,13 @@
         {
           "category": "brittle-selectors-or-js-rendering",
           "message": "No items parsed from source payload",
-          "at": "2026-12-07T17:17:48.735Z"
+          "at": "2026-12-08T16:57:43.508Z"
         }
       ],
       "replacementSuggestion": "",
-      "reviewBy": "2026-12-14T17:17:48.735Z",
-      "lastFailureAt": "2026-12-07T17:17:48.735Z",
-      "lastCheckedAt": "2026-12-07T17:17:48.735Z"
+      "reviewBy": "2026-12-15T16:57:43.508Z",
+      "lastFailureAt": "2026-12-08T16:57:43.508Z",
+      "lastCheckedAt": "2026-12-08T16:57:43.508Z"
     },
     {
       "id": "volcano-discovery-rss",
@@ -11959,13 +11959,13 @@
         {
           "category": "blocked-or-auth",
           "message": "HTTP 403",
-          "at": "2026-12-07T17:17:48.735Z"
+          "at": "2026-12-08T16:57:43.508Z"
         }
       ],
       "replacementSuggestion": "",
-      "reviewBy": "2026-12-14T17:17:48.735Z",
-      "lastFailureAt": "2026-12-07T17:17:48.735Z",
-      "lastCheckedAt": "2026-12-07T17:17:48.735Z"
+      "reviewBy": "2026-12-15T16:57:43.508Z",
+      "lastFailureAt": "2026-12-08T16:57:43.508Z",
+      "lastCheckedAt": "2026-12-08T16:57:43.508Z"
     },
     {
       "id": "ec-eluniverso-rss",
@@ -12008,13 +12008,13 @@
         {
           "category": "anti-bot-protection",
           "message": "Blocked by anti-bot protection",
-          "at": "2026-12-07T17:17:48.735Z"
+          "at": "2026-12-08T16:57:43.508Z"
         }
       ],
       "replacementSuggestion": "",
-      "reviewBy": "2026-12-14T17:17:48.735Z",
-      "lastFailureAt": "2026-12-07T17:17:48.735Z",
-      "lastCheckedAt": "2026-12-07T17:17:48.735Z"
+      "reviewBy": "2026-12-15T16:57:43.508Z",
+      "lastFailureAt": "2026-12-08T16:57:43.508Z",
+      "lastCheckedAt": "2026-12-08T16:57:43.508Z"
     },
     {
       "id": "southfront-feed",
@@ -12057,13 +12057,13 @@
         {
           "category": "network-failure",
           "message": "fetch failed",
-          "at": "2026-12-07T17:17:48.735Z"
+          "at": "2026-12-08T16:57:43.508Z"
         }
       ],
       "replacementSuggestion": "",
-      "reviewBy": "2026-12-14T17:17:48.735Z",
-      "lastFailureAt": "2026-12-07T17:17:48.735Z",
-      "lastCheckedAt": "2026-12-07T17:17:48.735Z"
+      "reviewBy": "2026-12-15T16:57:43.508Z",
+      "lastFailureAt": "2026-12-08T16:57:43.508Z",
+      "lastCheckedAt": "2026-12-08T16:57:43.508Z"
     },
     {
       "id": "inteltechniques-blog-feed",
@@ -12106,13 +12106,13 @@
         {
           "category": "anti-bot-protection",
           "message": "Blocked by anti-bot protection",
-          "at": "2026-12-07T17:17:48.735Z"
+          "at": "2026-12-08T16:57:43.508Z"
         }
       ],
       "replacementSuggestion": "",
-      "reviewBy": "2026-12-14T17:17:48.735Z",
-      "lastFailureAt": "2026-12-07T17:17:48.735Z",
-      "lastCheckedAt": "2026-12-07T17:17:48.735Z"
+      "reviewBy": "2026-12-15T16:57:43.508Z",
+      "lastFailureAt": "2026-12-08T16:57:43.508Z",
+      "lastCheckedAt": "2026-12-08T16:57:43.508Z"
     },
     {
       "id": "the-sun-all-english",
@@ -12155,13 +12155,13 @@
         {
           "category": "brittle-selectors-or-js-rendering",
           "message": "No items parsed from source payload",
-          "at": "2026-12-07T17:17:48.735Z"
+          "at": "2026-12-08T16:57:43.508Z"
         }
       ],
       "replacementSuggestion": "",
-      "reviewBy": "2026-12-14T17:17:48.735Z",
-      "lastFailureAt": "2026-12-07T17:17:48.735Z",
-      "lastCheckedAt": "2026-12-07T17:17:48.735Z"
+      "reviewBy": "2026-12-15T16:57:43.508Z",
+      "lastFailureAt": "2026-12-08T16:57:43.508Z",
+      "lastCheckedAt": "2026-12-08T16:57:43.508Z"
     },
     {
       "id": "the-sun-homepage",
@@ -12204,13 +12204,13 @@
         {
           "category": "brittle-selectors-or-js-rendering",
           "message": "No items parsed from source payload",
-          "at": "2026-12-07T17:17:48.735Z"
+          "at": "2026-12-08T16:57:43.508Z"
         }
       ],
       "replacementSuggestion": "",
-      "reviewBy": "2026-12-14T17:17:48.735Z",
-      "lastFailureAt": "2026-12-07T17:17:48.735Z",
-      "lastCheckedAt": "2026-12-07T17:17:48.735Z"
+      "reviewBy": "2026-12-15T16:57:43.508Z",
+      "lastFailureAt": "2026-12-08T16:57:43.508Z",
+      "lastCheckedAt": "2026-12-08T16:57:43.508Z"
     },
     {
       "id": "the-sun-news-english",
@@ -12253,13 +12253,13 @@
         {
           "category": "brittle-selectors-or-js-rendering",
           "message": "No items parsed from source payload",
-          "at": "2026-12-07T17:17:48.735Z"
+          "at": "2026-12-08T16:57:43.508Z"
         }
       ],
       "replacementSuggestion": "",
-      "reviewBy": "2026-12-14T17:17:48.735Z",
-      "lastFailureAt": "2026-12-07T17:17:48.735Z",
-      "lastCheckedAt": "2026-12-07T17:17:48.735Z"
+      "reviewBy": "2026-12-15T16:57:43.508Z",
+      "lastFailureAt": "2026-12-08T16:57:43.508Z",
+      "lastCheckedAt": "2026-12-08T16:57:43.508Z"
     },
     {
       "id": "the-scottish-sun",
@@ -12302,13 +12302,13 @@
         {
           "category": "brittle-selectors-or-js-rendering",
           "message": "No items parsed from source payload",
-          "at": "2026-12-07T17:17:48.735Z"
+          "at": "2026-12-08T16:57:43.508Z"
         }
       ],
       "replacementSuggestion": "",
-      "reviewBy": "2026-12-14T17:17:48.735Z",
-      "lastFailureAt": "2026-12-07T17:17:48.735Z",
-      "lastCheckedAt": "2026-12-07T17:17:48.735Z"
+      "reviewBy": "2026-12-15T16:57:43.508Z",
+      "lastFailureAt": "2026-12-08T16:57:43.508Z",
+      "lastCheckedAt": "2026-12-08T16:57:43.508Z"
     },
     {
       "id": "nitter-uk-incident-keywords",
@@ -12351,13 +12351,13 @@
         {
           "category": "dead-or-moved-url",
           "message": "HTTP 410",
-          "at": "2026-12-07T17:17:48.735Z"
+          "at": "2026-12-08T16:57:43.508Z"
         }
       ],
       "replacementSuggestion": "",
-      "reviewBy": "2026-12-14T17:17:48.735Z",
-      "lastFailureAt": "2026-12-07T17:17:48.735Z",
-      "lastCheckedAt": "2026-12-07T17:17:48.735Z"
+      "reviewBy": "2026-12-15T16:57:43.508Z",
+      "lastFailureAt": "2026-12-08T16:57:43.508Z",
+      "lastCheckedAt": "2026-12-08T16:57:43.508Z"
     },
     {
       "id": "uk-parliament-foreign-affairs-committee",
@@ -12400,13 +12400,13 @@
         {
           "category": "brittle-selectors-or-js-rendering",
           "message": "No items parsed from source payload",
-          "at": "2026-12-07T17:17:48.735Z"
+          "at": "2026-12-08T16:57:43.508Z"
         }
       ],
       "replacementSuggestion": "",
-      "reviewBy": "2026-12-14T17:17:48.735Z",
-      "lastFailureAt": "2026-12-07T17:17:48.735Z",
-      "lastCheckedAt": "2026-12-07T17:17:48.735Z"
+      "reviewBy": "2026-12-15T16:57:43.508Z",
+      "lastFailureAt": "2026-12-08T16:57:43.508Z",
+      "lastCheckedAt": "2026-12-08T16:57:43.508Z"
     },
     {
       "id": "requested-rss-feed-48d28e8f4091",
@@ -12449,13 +12449,13 @@
         {
           "category": "brittle-selectors-or-js-rendering",
           "message": "No items parsed from source payload",
-          "at": "2026-12-07T17:17:48.735Z"
+          "at": "2026-12-08T16:57:43.508Z"
         }
       ],
       "replacementSuggestion": "",
-      "reviewBy": "2026-12-14T17:17:48.735Z",
-      "lastFailureAt": "2026-12-07T17:17:48.735Z",
-      "lastCheckedAt": "2026-12-07T17:17:48.735Z"
+      "reviewBy": "2026-12-15T16:57:43.508Z",
+      "lastFailureAt": "2026-12-08T16:57:43.508Z",
+      "lastCheckedAt": "2026-12-08T16:57:43.508Z"
     },
     {
       "id": "requested-rss-feed-c34c5c93b43b",
@@ -12498,13 +12498,13 @@
         {
           "category": "brittle-selectors-or-js-rendering",
           "message": "No items parsed from source payload",
-          "at": "2026-12-07T17:17:48.735Z"
+          "at": "2026-12-08T16:57:43.508Z"
         }
       ],
       "replacementSuggestion": "",
-      "reviewBy": "2026-12-14T17:17:48.735Z",
-      "lastFailureAt": "2026-12-07T17:17:48.735Z",
-      "lastCheckedAt": "2026-12-07T17:17:48.735Z"
+      "reviewBy": "2026-12-15T16:57:43.508Z",
+      "lastFailureAt": "2026-12-08T16:57:43.508Z",
+      "lastCheckedAt": "2026-12-08T16:57:43.508Z"
     },
     {
       "id": "requested-rss-feed-3f8b8535297b",
@@ -12547,13 +12547,13 @@
         {
           "category": "brittle-selectors-or-js-rendering",
           "message": "No items parsed from source payload",
-          "at": "2026-12-07T17:17:48.735Z"
+          "at": "2026-12-08T16:57:43.508Z"
         }
       ],
       "replacementSuggestion": "",
-      "reviewBy": "2026-12-14T17:17:48.735Z",
-      "lastFailureAt": "2026-12-07T17:17:48.735Z",
-      "lastCheckedAt": "2026-12-07T17:17:48.735Z"
+      "reviewBy": "2026-12-15T16:57:43.508Z",
+      "lastFailureAt": "2026-12-08T16:57:43.508Z",
+      "lastCheckedAt": "2026-12-08T16:57:43.508Z"
     },
     {
       "id": "austria-interior-ministry-rss-index",
@@ -12596,13 +12596,13 @@
         {
           "category": "unknown",
           "message": "Cannot read properties of undefined (reading 'tagName')",
-          "at": "2026-12-07T17:17:48.735Z"
+          "at": "2026-12-08T16:57:43.508Z"
         }
       ],
       "replacementSuggestion": "",
-      "reviewBy": "2026-12-14T17:17:48.735Z",
-      "lastFailureAt": "2026-12-07T17:17:48.735Z",
-      "lastCheckedAt": "2026-12-07T17:17:48.735Z"
+      "reviewBy": "2026-12-15T16:57:43.508Z",
+      "lastFailureAt": "2026-12-08T16:57:43.508Z",
+      "lastCheckedAt": "2026-12-08T16:57:43.508Z"
     },
     {
       "id": "bdk-rss",
@@ -12645,13 +12645,13 @@
         {
           "category": "brittle-selectors-or-js-rendering",
           "message": "No items parsed from source payload",
-          "at": "2026-12-07T17:17:48.735Z"
+          "at": "2026-12-08T16:57:43.508Z"
         }
       ],
       "replacementSuggestion": "",
-      "reviewBy": "2026-12-14T17:17:48.735Z",
-      "lastFailureAt": "2026-12-07T17:17:48.735Z",
-      "lastCheckedAt": "2026-12-07T17:17:48.735Z"
+      "reviewBy": "2026-12-15T16:57:43.508Z",
+      "lastFailureAt": "2026-12-08T16:57:43.508Z",
+      "lastCheckedAt": "2026-12-08T16:57:43.508Z"
     },
     {
       "id": "de-bmj-press-rss",
@@ -12694,13 +12694,13 @@
         {
           "category": "brittle-selectors-or-js-rendering",
           "message": "No items parsed from source payload",
-          "at": "2026-12-07T17:17:48.735Z"
+          "at": "2026-12-08T16:57:43.508Z"
         }
       ],
       "replacementSuggestion": "",
-      "reviewBy": "2026-12-14T17:17:48.735Z",
-      "lastFailureAt": "2026-12-07T17:17:48.735Z",
-      "lastCheckedAt": "2026-12-07T17:17:48.735Z"
+      "reviewBy": "2026-12-15T16:57:43.508Z",
+      "lastFailureAt": "2026-12-08T16:57:43.508Z",
+      "lastCheckedAt": "2026-12-08T16:57:43.508Z"
     },
     {
       "id": "dw-europe-rss",
@@ -12743,13 +12743,13 @@
         {
           "category": "brittle-selectors-or-js-rendering",
           "message": "No items parsed from source payload",
-          "at": "2026-12-07T17:17:48.735Z"
+          "at": "2026-12-08T16:57:43.508Z"
         }
       ],
       "replacementSuggestion": "",
-      "reviewBy": "2026-12-14T17:17:48.735Z",
-      "lastFailureAt": "2026-12-07T17:17:48.735Z",
-      "lastCheckedAt": "2026-12-07T17:17:48.735Z"
+      "reviewBy": "2026-12-15T16:57:43.508Z",
+      "lastFailureAt": "2026-12-08T16:57:43.508Z",
+      "lastCheckedAt": "2026-12-08T16:57:43.508Z"
     },
     {
       "id": "the-sun-all",
@@ -12792,13 +12792,13 @@
         {
           "category": "brittle-selectors-or-js-rendering",
           "message": "No items parsed from source payload",
-          "at": "2026-12-07T17:17:48.735Z"
+          "at": "2026-12-08T16:57:43.508Z"
         }
       ],
       "replacementSuggestion": "",
-      "reviewBy": "2026-12-14T17:17:48.735Z",
-      "lastFailureAt": "2026-12-07T17:17:48.735Z",
-      "lastCheckedAt": "2026-12-07T17:17:48.735Z"
+      "reviewBy": "2026-12-15T16:57:43.508Z",
+      "lastFailureAt": "2026-12-08T16:57:43.508Z",
+      "lastCheckedAt": "2026-12-08T16:57:43.508Z"
     },
     {
       "id": "the-sun",
@@ -12841,13 +12841,13 @@
         {
           "category": "brittle-selectors-or-js-rendering",
           "message": "No items parsed from source payload",
-          "at": "2026-12-07T17:17:48.735Z"
+          "at": "2026-12-08T16:57:43.508Z"
         }
       ],
       "replacementSuggestion": "",
-      "reviewBy": "2026-12-14T17:17:48.735Z",
-      "lastFailureAt": "2026-12-07T17:17:48.735Z",
-      "lastCheckedAt": "2026-12-07T17:17:48.735Z"
+      "reviewBy": "2026-12-15T16:57:43.508Z",
+      "lastFailureAt": "2026-12-08T16:57:43.508Z",
+      "lastCheckedAt": "2026-12-08T16:57:43.508Z"
     },
     {
       "id": "act-campaign-feed",
@@ -12890,13 +12890,13 @@
         {
           "category": "brittle-selectors-or-js-rendering",
           "message": "No items parsed from source payload",
-          "at": "2026-12-07T17:17:48.735Z"
+          "at": "2026-12-08T16:57:43.508Z"
         }
       ],
       "replacementSuggestion": "",
-      "reviewBy": "2026-12-14T17:17:48.735Z",
-      "lastFailureAt": "2026-12-07T17:17:48.735Z",
-      "lastCheckedAt": "2026-12-07T17:17:48.735Z"
+      "reviewBy": "2026-12-15T16:57:43.508Z",
+      "lastFailureAt": "2026-12-08T16:57:43.508Z",
+      "lastCheckedAt": "2026-12-08T16:57:43.508Z"
     },
     {
       "id": "cumbria-police-news",
@@ -12939,13 +12939,13 @@
         {
           "category": "anti-bot-protection",
           "message": "Blocked by anti-bot protection",
-          "at": "2026-12-07T17:17:48.735Z"
+          "at": "2026-12-08T16:57:43.508Z"
         }
       ],
       "replacementSuggestion": "",
-      "reviewBy": "2026-12-14T17:17:48.735Z",
-      "lastFailureAt": "2026-12-07T17:17:48.735Z",
-      "lastCheckedAt": "2026-12-07T17:17:48.735Z"
+      "reviewBy": "2026-12-15T16:57:43.508Z",
+      "lastFailureAt": "2026-12-08T16:57:43.508Z",
+      "lastCheckedAt": "2026-12-08T16:57:43.508Z"
     },
     {
       "id": "ctc-sentinel",
@@ -12988,13 +12988,13 @@
         {
           "category": "brittle-selectors-or-js-rendering",
           "message": "No items parsed from source payload",
-          "at": "2026-12-07T17:17:48.735Z"
+          "at": "2026-12-08T16:57:43.508Z"
         }
       ],
       "replacementSuggestion": "",
-      "reviewBy": "2026-12-14T17:17:48.735Z",
-      "lastFailureAt": "2026-12-07T17:17:48.735Z",
-      "lastCheckedAt": "2026-12-07T17:17:48.735Z"
+      "reviewBy": "2026-12-15T16:57:43.508Z",
+      "lastFailureAt": "2026-12-08T16:57:43.508Z",
+      "lastCheckedAt": "2026-12-08T16:57:43.508Z"
     },
     {
       "id": "fbi-national-press-releases",
@@ -13037,13 +13037,13 @@
         {
           "category": "blocked-or-auth",
           "message": "HTTP 403",
-          "at": "2026-12-07T17:17:48.735Z"
+          "at": "2026-12-08T16:57:43.508Z"
         }
       ],
       "replacementSuggestion": "",
-      "reviewBy": "2026-12-14T17:17:48.735Z",
-      "lastFailureAt": "2026-12-07T17:17:48.735Z",
-      "lastCheckedAt": "2026-12-07T17:17:48.735Z"
+      "reviewBy": "2026-12-15T16:57:43.508Z",
+      "lastFailureAt": "2026-12-08T16:57:43.508Z",
+      "lastCheckedAt": "2026-12-08T16:57:43.508Z"
     },
     {
       "id": "fbi-stories",
@@ -13086,13 +13086,13 @@
         {
           "category": "blocked-or-auth",
           "message": "HTTP 403",
-          "at": "2026-12-07T17:17:48.735Z"
+          "at": "2026-12-08T16:57:43.508Z"
         }
       ],
       "replacementSuggestion": "",
-      "reviewBy": "2026-12-14T17:17:48.735Z",
-      "lastFailureAt": "2026-12-07T17:17:48.735Z",
-      "lastCheckedAt": "2026-12-07T17:17:48.735Z"
+      "reviewBy": "2026-12-15T16:57:43.508Z",
+      "lastFailureAt": "2026-12-08T16:57:43.508Z",
+      "lastCheckedAt": "2026-12-08T16:57:43.508Z"
     },
     {
       "id": "fbi-top-stories",
@@ -13135,13 +13135,13 @@
         {
           "category": "blocked-or-auth",
           "message": "HTTP 403",
-          "at": "2026-12-07T17:17:48.735Z"
+          "at": "2026-12-08T16:57:43.508Z"
         }
       ],
       "replacementSuggestion": "",
-      "reviewBy": "2026-12-14T17:17:48.735Z",
-      "lastFailureAt": "2026-12-07T17:17:48.735Z",
-      "lastCheckedAt": "2026-12-07T17:17:48.735Z"
+      "reviewBy": "2026-12-15T16:57:43.508Z",
+      "lastFailureAt": "2026-12-08T16:57:43.508Z",
+      "lastCheckedAt": "2026-12-08T16:57:43.508Z"
     },
     {
       "id": "above-top-secret-rss",
@@ -13184,13 +13184,13 @@
         {
           "category": "timeout",
           "message": "This operation was aborted",
-          "at": "2026-12-07T17:17:48.735Z"
+          "at": "2026-12-08T16:57:43.508Z"
         }
       ],
       "replacementSuggestion": "",
-      "reviewBy": "2026-12-14T17:17:48.735Z",
-      "lastFailureAt": "2026-12-07T17:17:48.735Z",
-      "lastCheckedAt": "2026-12-07T17:17:48.735Z"
+      "reviewBy": "2026-12-15T16:57:43.508Z",
+      "lastFailureAt": "2026-12-08T16:57:43.508Z",
+      "lastCheckedAt": "2026-12-08T16:57:43.508Z"
     },
     {
       "id": "spain-interior-ministry-news",

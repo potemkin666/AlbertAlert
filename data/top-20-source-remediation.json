@@ -1,7 +1,7 @@
 {
   "generatedFrom": "live-alerts.json",
-  "generatedAt": "2026-12-07T17:17:48.735Z",
-  "totalSourceErrors": 113,
+  "generatedAt": "2026-12-08T16:57:43.508Z",
+  "totalSourceErrors": 108,
   "top20": [
     {
       "id": "aviation-herald-rss",
@@ -140,23 +140,6 @@
       "isMachineReadable": true
     },
     {
-      "id": "reddit-unitedkingdom-rss",
-      "provider": "Reddit - r/unitedkingdom",
-      "endpoint": "https://www.reddit.com/r/unitedkingdom/.rss",
-      "finalUrl": "",
-      "category": "not-found-404",
-      "statusKind": "",
-      "message": "HTTP 404",
-      "status": 404,
-      "rankScore": 5,
-      "suggestedAction": "move source to quarantine and replace endpoint with current live URL",
-      "replacementCandidate": "",
-      "sourceKind": "rss",
-      "sourceLane": "context",
-      "sourceRegion": "",
-      "isMachineReadable": true
-    },
-    {
       "id": "reddit-worldnews-rss",
       "provider": "Reddit - r/worldnews",
       "endpoint": "https://www.reddit.com/r/worldnews/.rss",
@@ -242,23 +225,6 @@
       "isMachineReadable": true
     },
     {
-      "id": "west-yorkshire-police-missing-rss",
-      "provider": "West Yorkshire Police - Missing",
-      "endpoint": "https://www.westyorkshire.police.uk/news-appeals/missing",
-      "finalUrl": "",
-      "category": "not-found-404",
-      "statusKind": "",
-      "message": "HTTP 404",
-      "status": 404,
-      "rankScore": 5,
-      "suggestedAction": "move source to quarantine and replace endpoint with current live URL",
-      "replacementCandidate": "",
-      "sourceKind": "html",
-      "sourceLane": "incidents",
-      "sourceRegion": "",
-      "isMachineReadable": false
-    },
-    {
       "id": "cheshire-police-news",
       "provider": "North West Bylines - Cheshire",
       "endpoint": "https://northwestbylines.co.uk/category/region/cheshire/feed/",
@@ -274,6 +240,23 @@
       "sourceLane": "incidents",
       "sourceRegion": "",
       "isMachineReadable": true
+    },
+    {
+      "id": "ct-policing-london",
+      "provider": "Counter Terrorism Policing London",
+      "endpoint": "https://www.counterterrorism.police.uk/counter-terrorism-policing-london",
+      "finalUrl": "https://www.counterterrorism.police.uk/counter-terrorism-policing-london/",
+      "category": "moved-temporarily",
+      "statusKind": "",
+      "message": "Blocked by anti-bot protection",
+      "status": 200,
+      "rankScore": 4,
+      "suggestedAction": "update source endpoint to redirected final URL",
+      "replacementCandidate": "https://www.counterterrorism.police.uk/counter-terrorism-policing-london/",
+      "sourceKind": "html",
+      "sourceLane": "incidents",
+      "sourceRegion": "",
+      "isMachineReadable": false
     },
     {
       "id": "ctc-sentinel",
@@ -338,6 +321,23 @@
       "rankScore": 4,
       "suggestedAction": "update source endpoint to redirected final URL",
       "replacementCandidate": "https://www.marieclaire.co.uk/feeds.xml",
+      "sourceKind": "rss",
+      "sourceLane": "context",
+      "sourceRegion": "",
+      "isMachineReadable": true
+    },
+    {
+      "id": "maritime-executive-rss",
+      "provider": "The Maritime Executive",
+      "endpoint": "https://www.maritime-executive.com/rss",
+      "finalUrl": "https://maritime-executive.com/rss",
+      "category": "moved-temporarily",
+      "statusKind": "",
+      "message": "HTTP 404",
+      "status": 404,
+      "rankScore": 4,
+      "suggestedAction": "update source endpoint to redirected final URL",
+      "replacementCandidate": "https://maritime-executive.com/rss",
       "sourceKind": "rss",
       "sourceLane": "context",
       "sourceRegion": "",
